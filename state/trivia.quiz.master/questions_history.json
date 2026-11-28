@@ -4342,5 +4342,53 @@
   "topic": "Science",
   "q": "Which planet in our solar system is the only one not named after a god?",
   "a": "Earth"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "Which tool, invented by Johannes Gutenberg in the 1400s, made books much easier to copy?",
+  "a": "Printing press"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "What do solar panels turn into electricity?",
+  "a": "Sunlight"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "What does a computer's keyboard let you do?",
+  "a": "Type letters"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "What kind of energy does a hydroelectric dam use to make electricity?",
+  "a": "Moving water"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "Which gas fills the glass of many old neon signs to make them glow?",
+  "a": "Neon"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "What was the name of the first successful photograph process, announced in France in 1839?",
+  "a": "Daguerreotype"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "Which invention by Thomas Edison in 1877 could play back recorded sound?",
+  "a": "Phonograph"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Technology",
+  "q": "Which French thinker built an early gear-based adding machine called the Pascaline?",
+  "a": "Blaise Pascal"
  }
 ]
