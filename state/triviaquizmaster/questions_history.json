@@ -4384,5 +4384,53 @@
   "topic": "Sports",
   "q": "Which sport features the Iditarod, a long race across Alaska?",
   "a": "Sled dog racing"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "What is the tallest known volcano in our solar system, found on Mars?",
+  "a": "Olympus Mons"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "Which planet is the only one that spins tipped over on its side?",
+  "a": "Uranus"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "What do astronauts on the International Space Station experience that makes them float?",
+  "a": "Microgravity"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "Which famous space dog became the first animal to orbit Earth?",
+  "a": "Laika"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "What is the name of Earth's galaxy?",
+  "a": "Milky Way"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "What is the name of the first American woman in space, who flew in 1983?",
+  "a": "Sally Ride"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "What is the name of the Sun's family of planets and other objects together?",
+  "a": "Solar system"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Space",
+  "q": "What is the name of the biggest moon of Saturn?",
+  "a": "Titan"
  }
 ]
