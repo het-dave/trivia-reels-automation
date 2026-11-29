@@ -4768,5 +4768,53 @@
   "topic": "Movies",
   "q": "Which film features a clownfish father crossing the ocean to find his son?",
   "a": "Finding Nemo"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient civilization invented the first known writing system, called cuneiform?",
+  "a": "Sumerians"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which Carthaginian general crossed the Alps with elephants to attack Rome?",
+  "a": "Hannibal"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which American president made the Louisiana Purchase, doubling the young United States?",
+  "a": "Thomas Jefferson"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient civilization of the Indus Valley built the planned city of Mohenjo-daro?",
+  "a": "Harappan"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which Norman duke became king of England after winning the Battle of Hastings?",
+  "a": "William"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient people built the pyramids known as the Pyramids of Giza?",
+  "a": "Egyptians"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which medieval invention by Johannes Gutenberg helped spread books across Europe?",
+  "a": "Printing press"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which civilization built the mountain city of Machu Picchu?",
+  "a": "Inca"
  }
 ]
