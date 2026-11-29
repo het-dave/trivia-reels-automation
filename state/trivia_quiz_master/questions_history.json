@@ -4624,5 +4624,53 @@
   "topic": "Science",
   "q": "What is the hardest part of the human body, covering your teeth?",
   "a": "Enamel"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "Which device sends internet signals wirelessly around a home?",
+  "a": "Router"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "What do we call the small picture on a computer screen that you click to open a program?",
+  "a": "Icon"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "Which tiny dots make up the pictures on a digital screen?",
+  "a": "Pixels"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "Which planet have NASA rovers explored by driving across its dusty red surface?",
+  "a": "Mars"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "Which Finnish student started creating the Linux operating system in 1991?",
+  "a": "Linus Torvalds"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "What is the name of the number system computers use, made only of ones and zeros?",
+  "a": "Binary"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "Which kind of light, used in fiber optic cables, carries internet data under oceans?",
+  "a": "Laser light"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Technology",
+  "q": "Which company introduced the first iPhone in 2007?",
+  "a": "Apple"
  }
 ]
