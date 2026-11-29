@@ -4486,5 +4486,53 @@
   "topic": "Movies",
   "q": "Which 1991 Disney film features a book-loving girl named Belle?",
   "a": "Beauty and the Beast"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient Greek city hosted the first Olympic Games?",
+  "a": "Olympia"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient Egyptian pharaoh built the Great Pyramid of Giza?",
+  "a": "Khufu"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which Dutch scientist improved the microscope and first observed tiny microbes?",
+  "a": "Antonie van Leeuwenhoek"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "What was the name of the ship on which Charles Darwin sailed around the world?",
+  "a": "HMS Beagle"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient Roman writer, a statesman, was famous for speeches like those against Catiline?",
+  "a": "Cicero"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which ancient people built the city of Petra, carved into rose-colored rock in modern Jordan?",
+  "a": "Nabataeans"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which president is shown on Mount Rushmore with Washington, Jefferson, and Lincoln?",
+  "a": "Theodore Roosevelt"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "History",
+  "q": "Which empire's rulers were called tsars before the empire ended in 1917?",
+  "a": "Russian"
  }
 ]
