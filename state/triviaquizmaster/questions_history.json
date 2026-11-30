@@ -4720,5 +4720,53 @@
   "topic": "Movies",
   "q": "Which studio made the movie Shrek?",
   "a": "DreamWorks"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In which sport would you find a pitcher, a catcher, and a shortstop?",
+  "a": "Baseball"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which winter sport has riders gliding down snowy slopes on one board?",
+  "a": "Snowboarding"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which Brazilian soccer star, nicknamed the King of Football, won three World Cups?",
+  "a": "Pelé"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which sport is played on a table with a small hollow ball and paddles?",
+  "a": "Table tennis"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In which sport is the Lombardi Trophy awarded to the champion?",
+  "a": "American football"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which Olympic swimming stroke is nicknamed the crawl?",
+  "a": "Freestyle"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In which sport do teams try to score goals using a puck?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "How long is a standard marathon, in miles, rounded to the nearest whole number?",
+  "a": "Twenty-six"
  }
 ]
