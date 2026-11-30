@@ -4732,5 +4732,53 @@
   "topic": "Sports",
   "q": "Which sport uses a netted stick to carry and throw a small rubber ball?",
   "a": "Lacrosse"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "What do you call the small blinking line that shows where you type on a screen?",
+  "a": "Cursor"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "What is the name of the tiny brain chip that runs a computer's instructions, shortened to CPU?",
+  "a": "Processor"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "Which tool, shaped like a tiny glass bulb, was used in early computers before transistors?",
+  "a": "Vacuum tube"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "What kind of fiber carries internet signals as flashes of light under the sea?",
+  "a": "Optical fiber"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "What did the first computer mouse have for a body?",
+  "a": "A wooden shell"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "What is the name of the first artificial satellite launched in 1957?",
+  "a": "Sputnik"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "Which Scottish-born inventor is credited with patenting the telephone in 1876?",
+  "a": "Alexander Graham Bell"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Technology",
+  "q": "Which Scottish engineer gave the first public demonstration of television in 1926?",
+  "a": "John Logie Baird"
  }
 ]
