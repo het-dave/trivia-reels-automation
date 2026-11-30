@@ -4624,5 +4624,53 @@
   "topic": "Food",
   "q": "What is the main ingredient in the Korean dish bibimbap, served in a bowl with vegetables?",
   "a": "Rice"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "What is the hardest substance in the human body?",
+  "a": "Tooth enamel"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "What is the name of the sticky protein in your blood that helps form scabs?",
+  "a": "Fibrin"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "Which part of the cell is known as its powerhouse, making energy?",
+  "a": "Mitochondrion"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "What is the name of the process where a solid turns straight into a gas?",
+  "a": "Sublimation"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "What force keeps your feet on the ground instead of floating away?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "What is the name of the sound-wave effect that makes an ambulance siren change pitch as it passes?",
+  "a": "Doppler effect"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "Which scale is used to measure how acidic or basic a liquid is?",
+  "a": "pH scale"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Science",
+  "q": "What is the name for the type of animal that is warm-blooded and has feathers?",
+  "a": "Bird"
  }
 ]
