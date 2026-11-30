@@ -4768,5 +4768,53 @@
   "topic": "Sports",
   "q": "How long is a standard marathon, in miles, rounded to the nearest whole number?",
   "a": "Twenty-six"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "What is the name of the spacecraft that first visited Neptune up close in 1989?",
+  "a": "Voyager Two"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "What is the name of the huge volcano on Mars, the tallest known in our solar system?",
+  "a": "Olympus Mons"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "What happens during a solar eclipse?",
+  "a": "Moon blocks the Sun"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "What do we call a ball of ice and dust that grows a glowing tail near the Sun?",
+  "a": "Comet"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "Which two spacecraft launched in 1977 are now in interstellar space?",
+  "a": "Voyager one and two"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "Which planet takes the longest to orbit the Sun among the eight planets?",
+  "a": "Neptune"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "What is the name of the Moon's lighter, mountainous regions?",
+  "a": "Highlands"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Space",
+  "q": "Which Russian word for a space traveler is used instead of astronaut?",
+  "a": "Cosmonaut"
  }
 ]
