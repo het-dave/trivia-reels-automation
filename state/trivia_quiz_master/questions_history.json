@@ -4912,5 +4912,53 @@
   "topic": "Sports",
   "q": "How many players from one team are on the field in soccer, including the goalkeeper?",
   "a": "Eleven"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which country is home to the Great Barrier Reef, the world's largest coral reef system?",
+  "a": "Australia"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which Swiss city sits on a lake and shares its name with a famous lake in western Switzerland?",
+  "a": "Geneva"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which Nordic country has the capital Helsinki?",
+  "a": "Finland"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "What is the capital city of the United States?",
+  "a": "Washington, D.C."
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which city is the official capital of Tanzania?",
+  "a": "Dodoma"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which two countries share the island of Hispaniola?",
+  "a": "Haiti and Dominican Republic"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which mountain range forms much of the traditional border between Europe and Asia in Russia?",
+  "a": "Urals"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Geography",
+  "q": "Which Central American country is known for having no standing army and lots of rainforest?",
+  "a": "Costa Rica"
  }
 ]
