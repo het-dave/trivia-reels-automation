@@ -4816,5 +4816,53 @@
   "topic": "History",
   "q": "Which civilization built the mountain city of Machu Picchu?",
   "a": "Inca"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which meal is traditionally eaten first thing in the morning?",
+  "a": "Breakfast"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "What kind of animal produces the eggs most commonly eaten for breakfast?",
+  "a": "Chicken"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which vegetable are french fries made from?",
+  "a": "Potato"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which grain is dried and ground to make the Italian dish polenta?",
+  "a": "Corn"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which Mexican food is a thin flatbread often made from corn dough?",
+  "a": "Tortilla"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which sweet, sticky fruit grows on palm trees in the Middle East?",
+  "a": "Date"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which flaky, crescent-shaped pastry is a popular breakfast treat?",
+  "a": "Croissant"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Food",
+  "q": "Which city is famous for apple strudel, a pastry stretched into very thin dough?",
+  "a": "Vienna"
  }
 ]
