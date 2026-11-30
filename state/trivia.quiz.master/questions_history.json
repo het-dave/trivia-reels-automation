@@ -4684,5 +4684,53 @@
   "topic": "Food",
   "q": "Which country is the origin of the sandwich, named after an earl?",
   "a": "England"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which Olympic swimming stroke is performed on your back?",
+  "a": "Backstroke"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "What piece of equipment is used in the Olympic sport of hammer throw?",
+  "a": "Metal ball on a wire"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which city hosted the Summer Olympics in 2016, the first in South America?",
+  "a": "Rio de Janeiro"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "How many players from one team are on the court at once in basketball?",
+  "a": "Five"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which country is the birthplace of judo?",
+  "a": "Japan"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In tennis, what word is used for zero in scoring, as in fifteen love?",
+  "a": "Love"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "What surface is used at the French Open tennis tournament?",
+  "a": "Clay"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which sport uses a netted stick to carry and throw a small rubber ball?",
+  "a": "Lacrosse"
  }
 ]
