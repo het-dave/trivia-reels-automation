@@ -4864,5 +4864,53 @@
   "topic": "Food",
   "q": "Which city is famous for apple strudel, a pastry stretched into very thin dough?",
   "a": "Vienna"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Sumo wrestling originated in which country?",
+  "a": "Japan"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In which sport do athletes compete on a pommel horse, rings, and parallel bars?",
+  "a": "Gymnastics"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which sport, popular in Southeast Asia, has players kick a rattan ball over a net?",
+  "a": "Sepak takraw"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In which sport might you hear the terms birdie, bogey, and eagle?",
+  "a": "Golf"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which Olympic fencing sword scores with both its edge and its tip?",
+  "a": "Sabre"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "In which sport do players use sticks to hit a puck across the ice?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "Which place gave its name to the original ancient Olympic Games?",
+  "a": "Olympia"
+ },
+ {
+  "date": "2026-11-30",
+  "topic": "Sports",
+  "q": "How many players from one team are on the field in soccer, including the goalkeeper?",
+  "a": "Eleven"
  }
 ]
