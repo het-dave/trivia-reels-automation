@@ -5008,5 +5008,53 @@
   "topic": "Science",
   "q": "What is the name for a group of stars forming a pattern, like Orion?",
   "a": "Constellation"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is it called when the Moon passes between the Sun and Earth, blocking sunlight?",
+  "a": "Solar eclipse"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the name of the spacecraft pair launched in 1977 that visited the outer planets?",
+  "a": "Voyager"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the name of the comet that returns to Earth's sky about every seventy-six years?",
+  "a": "Halley's Comet"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the force that keeps planets in orbit around the Sun?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the name of the first human-made satellite, launched in 1957?",
+  "a": "Sputnik"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "Which planet has the Great Red Spot, a giant storm?",
+  "a": "Jupiter"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "Which Mars volcano is the tallest known volcano in our solar system?",
+  "a": "Olympus Mons"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "Which type of galaxy shape is the Andromeda Galaxy?",
+  "a": "Spiral"
  }
 ]
