@@ -4924,5 +4924,53 @@
   "topic": "Science",
   "q": "What is the chemical element with the symbol Fe, found in nails and steel?",
   "a": "Iron"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What does a light year measure?",
+  "a": "Distance"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "Olympus Mons, the tallest known volcano in the solar system, is on which planet?",
+  "a": "Mars"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "About how often does Halley's Comet return to our skies?",
+  "a": "Every 76 years"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "During a solar eclipse, what passes between Earth and the Sun?",
+  "a": "The Moon"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "Which pair of spacecraft launched in 1977 to explore the outer planets?",
+  "a": "Voyager"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the name of the force-free feeling astronauts experience while orbiting Earth?",
+  "a": "Weightlessness"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the name of the layer of Earth's atmosphere where the aurora lights appear?",
+  "a": "Thermosphere"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Space",
+  "q": "What is the name of Neptune's largest moon, which orbits backward?",
+  "a": "Triton"
  }
 ]
