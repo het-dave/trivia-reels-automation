@@ -5110,5 +5110,53 @@
   "topic": "Animals",
   "q": "On which continent do wild kangaroos live?",
   "a": "Australia"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "Which animated movie features a Polynesian girl who sails the ocean with the demigod Maui?",
+  "a": "Moana"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "Which 1993 film made by Steven Spielberg brought dinosaurs to life on an island theme park?",
+  "a": "Jurassic Park"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "Which animated movie from Disney and Pixar features a rat-hating chef named Skinner?",
+  "a": "Ratatouille"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "Which movie character is known for the red ruby slippers?",
+  "a": "Dorothy"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "Which 1941 Disney film features a baby elephant with giant ears who learns to fly?",
+  "a": "Dumbo"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "In The Matrix, what color is the pill Neo takes to learn the truth?",
+  "a": "Red"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "In Disney's The Jungle Book, what is the name of the bear who befriends Mowgli?",
+  "a": "Baloo"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Movies",
+  "q": "Which animated film features a panda named Po who becomes the Dragon Warrior?",
+  "a": "Kung Fu Panda"
  }
 ]
