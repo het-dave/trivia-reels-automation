@@ -5158,5 +5158,53 @@
   "topic": "Movies",
   "q": "Which animated film features a panda named Po who becomes the Dragon Warrior?",
   "a": "Kung Fu Panda"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which ancient Egyptian queen is famous for her lifelike painted bust found in Amarna?",
+  "a": "Nefertiti"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which Egyptian female pharaoh is known for her grand temple at Deir el-Bahari?",
+  "a": "Hatshepsut"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which Aztec capital city was built on an island in a lake, where Mexico City now stands?",
+  "a": "Tenochtitlan"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which British queen gave her name to an age that lasted from 1837 to 1901?",
+  "a": "Victoria"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which ancient people held the first known democratic assemblies in the city of Athens?",
+  "a": "Greeks"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "What material did early printers like Johannes Gutenberg use to make movable type in Europe?",
+  "a": "Metal"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which Greek ruler's army created an empire stretching from Greece to India in the fourth century BC?",
+  "a": "Alexander the Great"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "History",
+  "q": "Which ship of Magellan's fleet completed the first trip around the world?",
+  "a": "Victoria"
  }
 ]
