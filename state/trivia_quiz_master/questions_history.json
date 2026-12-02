@@ -5206,5 +5206,53 @@
   "topic": "History",
   "q": "Which ship of Magellan's fleet completed the first trip around the world?",
   "a": "Victoria"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "What is the name of the tiny electronic switch that replaced vacuum tubes in computers?",
+  "a": "Transistor"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "Which type of ray does an airport scanner use to see inside bags?",
+  "a": "X-ray"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "Which American created the QWERTY keyboard layout for an early typewriter?",
+  "a": "Christopher Sholes"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "What do the letters in the word laser describe: light amplification by what?",
+  "a": "Stimulated emission"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "Which Swiss watch brand's crown logo is famous around the world?",
+  "a": "Rolex"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "What kind of memory chip keeps its data even when the power is turned off?",
+  "a": "Flash memory"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "Which word describes a computer code error, named after an insect?",
+  "a": "Bug"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Technology",
+  "q": "How many sides does each cell of a honeycomb have, a shape used in some telescope mirrors?",
+  "a": "Six"
  }
 ]
