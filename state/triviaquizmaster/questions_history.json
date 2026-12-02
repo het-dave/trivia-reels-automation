@@ -5104,5 +5104,53 @@
   "topic": "Geography",
   "q": "Which country has the Great Barrier Reef off its northeast coast?",
   "a": "Australia"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "Which Jamaican sprinter won the 100 meters at the 2008, 2012, and 2016 Olympics?",
+  "a": "Usain Bolt"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "In which sport do players bump, set, and spike a ball over a net using their hands?",
+  "a": "Volleyball"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "In which Greek place did the ancient Olympic Games begin?",
+  "a": "Olympia"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "In which sport do athletes sit facing backward while moving a boat with oars?",
+  "a": "Rowing"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "Which swimming stroke has both arms moving together over the water with a dolphin kick?",
+  "a": "Butterfly"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "How many laps of a standard 400 meter track make up the 10,000 meter race?",
+  "a": "Twenty-five"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "How many players does a soccer team have on the field at once, including the goalkeeper?",
+  "a": "Eleven"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sports",
+  "q": "Which famous horse race is the first leg of the American Triple Crown?",
+  "a": "Kentucky Derby"
  }
 ]
