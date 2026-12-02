@@ -5152,5 +5152,59 @@
   "topic": "Sports",
   "q": "Which famous horse race is the first leg of the American Triple Crown?",
   "a": "Kentucky Derby"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "What is the name of the giant storm on Jupiter that is bigger than Earth?",
+  "a": "Great Red Spot"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "What is the biggest moon in the whole solar system?",
+  "a": "Ganymede"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "What do we call an icy object that grows a glowing tail near the Sun?",
+  "a": "Comet"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "What kind of star is our Sun?",
+  "a": "Yellow dwarf"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "Which Russian cosmonaut was the first human in space in 1961?",
+  "a": "Yuri Gagarin"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "What is the name of the first woman to travel into space, in 1963?",
+  "a": "Valentina Tereshkova"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "Which planet has the longest year of the eight planets?",
+  "a": "Neptune"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "What color does the planet Mars appear in the night sky?",
+  "a": "Reddish"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Space",
+  "q": "How long does the Moon take to orbit Earth once, about?",
+  "a": "One month"
  }
 ]
