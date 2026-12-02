@@ -5026,5 +5026,53 @@
   "topic": "Animals",
   "q": "Which bird lays the biggest egg of any bird alive?",
   "a": "Ostrich"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "In Charlie and the Chocolate Factory, what is the name of the candy maker who owns the factory?",
+  "a": "Willy Wonka"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "What is the name of the lion cub's evil uncle in The Lion King?",
+  "a": "Scar"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "In Wallace and Gromit, what is Wallace's favorite food to eat with crackers?",
+  "a": "Cheese"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "Which 1975 thriller made many people afraid to swim in the ocean?",
+  "a": "Jaws"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "Which animated movie features a character named Elsa singing about letting something go?",
+  "a": "Frozen"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "In Moana, what is the name of the demigod who has a magical fish hook?",
+  "a": "Maui"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "Which 1993 movie features a theme park with cloned dinosaurs on Isla Nublar?",
+  "a": "Jurassic Park"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Movies",
+  "q": "Which Pixar film follows a toy cowboy and a space ranger who become friends?",
+  "a": "Toy Story"
  }
 ]
