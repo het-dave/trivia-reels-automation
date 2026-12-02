@@ -5074,5 +5074,53 @@
   "topic": "Movies",
   "q": "Which Pixar film follows a toy cowboy and a space ranger who become friends?",
   "a": "Toy Story"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which Greek hero is said to have sailed with the Argonauts to find the Golden Fleece?",
+  "a": "Jason"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which inventor is credited with creating the movable-type printing press in Europe around 1440?",
+  "a": "Johannes Gutenberg"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which famous Polish-born astronomer said the Earth moves around the Sun?",
+  "a": "Nicolaus Copernicus"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which English king was forced to sign the Magna Carta in 1215?",
+  "a": "King John"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which Scottish-born inventor was awarded the first US patent for the telephone in 1876?",
+  "a": "Alexander Graham Bell"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which Polish-French scientist won Nobel Prizes in two different sciences?",
+  "a": "Marie Curie"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "Which Egyptian queen is shown in a famous painted bust found at Amarna?",
+  "a": "Nefertiti"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "History",
+  "q": "What are the giant carved stone heads of Easter Island called?",
+  "a": "Moai"
  }
 ]
