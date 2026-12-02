@@ -5008,5 +5008,53 @@
   "topic": "Food",
   "q": "Which part of the cacao plant is processed to make chocolate?",
   "a": "Beans"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "Which instrument does a drummer hit with sticks to keep the beat in a rock band?",
+  "a": "Drum kit"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "Which singer is famous for the song Thriller?",
+  "a": "Michael Jackson"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "What is the name of the small Hawaiian four-string instrument that looks like a tiny guitar?",
+  "a": "Ukulele"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "In which Austrian city was Mozart born?",
+  "a": "Salzburg"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "What is the name of the Irish drum used in folk music, played with a double-ended stick?",
+  "a": "Bodhran"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "What is the Italian name for the lowest female singing voice?",
+  "a": "Contralto"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "Which composer wrote the opera The Marriage of Figaro and also a Little Night Music serenade?",
+  "a": "Mozart"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Music",
+  "q": "Which Beatle was the drummer who sang lead on Yellow Submarine?",
+  "a": "Ringo Starr"
  }
 ]
