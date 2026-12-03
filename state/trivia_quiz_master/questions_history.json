@@ -5506,5 +5506,53 @@
   "topic": "Sports",
   "q": "Which sport features the positions of striker, midfielder, and defender?",
   "a": "Soccer"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "Which director made both Titanic and Avatar?",
+  "a": "James Cameron"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "Which Tom Hanks film is about a kind man who accidentally takes part in many big events?",
+  "a": "Forrest Gump"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "What is the last name of the superhero family in Pixar's The Incredibles?",
+  "a": "Parr"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "In which city does Rocky famously run up a grand set of museum steps?",
+  "a": "Philadelphia"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "In the animated film Madagascar, what kind of animal is Alex?",
+  "a": "Lion"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "Which 1995 movie stars a talking pig who wants to herd sheep?",
+  "a": "Babe"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "Which director made The Lord of the Rings film trilogy?",
+  "a": "Peter Jackson"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Movies",
+  "q": "In Disney's Zootopia, what kind of animal is the police officer Judy Hopps?",
+  "a": "Rabbit"
  }
 ]
