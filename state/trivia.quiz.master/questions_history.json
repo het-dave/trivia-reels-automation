@@ -5314,5 +5314,53 @@
   "topic": "Sports",
   "q": "Which sport has positions called point guard and center?",
   "a": "Basketball"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "Which planet has the Great Red Spot, a storm bigger than Earth?",
+  "a": "Jupiter"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What was the name of the first rover to explore Mars, landing in 1997?",
+  "a": "Sojourner"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What icy object orbits the Sun and grows a glowing tail when near it?",
+  "a": "Comet"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What is the name of the bright star that sits nearly above Earth's north pole?",
+  "a": "Polaris"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What is the name of the nearest large spiral galaxy to the Milky Way?",
+  "a": "Andromeda"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What color does the daytime sky look from the surface of the Moon?",
+  "a": "Black"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What is the point in the Moon's orbit closest to Earth called?",
+  "a": "Perigee"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Space",
+  "q": "What is the fuzzy cloud of gas and dust around a comet's icy core called?",
+  "a": "Coma"
  }
 ]
