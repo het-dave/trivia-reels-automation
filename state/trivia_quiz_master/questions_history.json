@@ -5458,5 +5458,53 @@
   "topic": "Food",
   "q": "Which vegetable is the star of the French dish ratatouille, along with zucchini and tomato?",
   "a": "Eggplant"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In which sport does a pitcher throw the ball to a catcher?",
+  "a": "Baseball"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which sport is played with a racket in a walled indoor court using a soft rubbery ball?",
+  "a": "Squash"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which high jump style, named after an Olympic champion, has athletes go over the bar backward?",
+  "a": "Fosbury Flop"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which Frenchman is known as the founder of the modern Olympic Games?",
+  "a": "Pierre de Coubertin"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In which sport do athletes compete in the slalom and giant slalom?",
+  "a": "Alpine skiing"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which sport uses a shuttlecock and has been an Olympic sport since 1992?",
+  "a": "Badminton"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which sport is played at Augusta National, home of the Masters?",
+  "a": "Golf"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which sport features the positions of striker, midfielder, and defender?",
+  "a": "Soccer"
  }
 ]
