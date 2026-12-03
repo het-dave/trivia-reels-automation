@@ -5266,5 +5266,53 @@
   "topic": "Food",
   "q": "Which fish is traditionally used in the Swedish dish gravlax, cured with salt, sugar and dill?",
   "a": "Salmon"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In which sport do players hit a ball with a cue to knock it into table pockets?",
+  "a": "Billiards"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In which track and field event would you see the Fosbury Flop?",
+  "a": "High jump"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which sport is known as Canada's official national winter sport?",
+  "a": "Hockey"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In tennis, what is it called when a serve is never touched by the opponent?",
+  "a": "Ace"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In baseball, what is a hit over the outfield fence in fair territory called?",
+  "a": "Home run"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In which sport do you aim arrows at a target with a bullseye?",
+  "a": "Archery"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "In which sport do you compete on rings, vault, and parallel bars?",
+  "a": "Gymnastics"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sports",
+  "q": "Which sport has positions called point guard and center?",
+  "a": "Basketball"
  }
 ]
