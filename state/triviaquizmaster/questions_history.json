@@ -5302,5 +5302,53 @@
   "topic": "Movies",
   "q": "Which 1941 film about a mystery called Rosebud is often ranked among the greatest ever?",
   "a": "Citizen Kane"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which ancient people built pyramids along the Nile and wrapped their dead as mummies?",
+  "a": "Egyptians"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which Roman general famously crossed the Rubicon river and later became dictator of Rome?",
+  "a": "Julius Caesar"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which Macedonian king created a huge empire stretching from Greece to India by age thirty?",
+  "a": "Alexander the Great"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which seafaring people from Scandinavia sailed in longships and raided and traded across Europe?",
+  "a": "Vikings"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which Portuguese explorer led the first voyage to sail around the world but did not finish it?",
+  "a": "Ferdinand Magellan"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which Greek historian is called the Father of History for his book about the Persian conflicts?",
+  "a": "Herodotus"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which Chinese dynasty is famous for its Terracotta Army buried with the first emperor?",
+  "a": "Qin"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "History",
+  "q": "Which Roman emperor refounded Byzantium as a new eastern capital?",
+  "a": "Constantine"
  }
 ]
