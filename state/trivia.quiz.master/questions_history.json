@@ -5518,5 +5518,53 @@
   "topic": "Science",
   "q": "Which of these cannot travel through empty space?",
   "a": "Sound"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which popular robot vacuum brand has a name that hints at a room and a dance?",
+  "a": "Roomba"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which tiny part, invented in 1947 at Bell Labs, replaced vacuum tubes in electronics?",
+  "a": "Transistor"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which English inventor designed the Analytical Engine, an early mechanical computer?",
+  "a": "Charles Babbage"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which invention by the Montgolfier brothers in 1783 carried people into the sky using hot air?",
+  "a": "Hot air balloon"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which Google-made mobile operating system had early versions named Cupcake and Donut?",
+  "a": "Android"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "What did the giant 1945 computer ENIAC use thousands of to do its calculations?",
+  "a": "Vacuum tubes"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which phone sensor helps detect when you turn or rotate the device?",
+  "a": "Gyroscope"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which part of a computer is often called its short-term memory, where it holds data while working?",
+  "a": "RAM"
  }
 ]
