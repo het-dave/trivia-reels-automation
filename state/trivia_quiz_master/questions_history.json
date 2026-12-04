@@ -5704,5 +5704,53 @@
   "topic": "Animals",
   "q": "Which animal group are dolphins and whales both part of?",
   "a": "Cetaceans"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which African lake is the largest in Africa by area?",
+  "a": "Lake Victoria"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which tiny landlocked country lies in the Pyrenees between France and Spain?",
+  "a": "Andorra"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which African river flows north through Egypt to the Mediterranean Sea?",
+  "a": "Nile"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which mountain chain includes Aconcagua, the highest peak in South America?",
+  "a": "Andes"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which is the largest country in Africa by area?",
+  "a": "Algeria"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which mountain, famous for its pyramid shape, stands on the Swiss and Italian border?",
+  "a": "Matterhorn"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which country has the capital city Reykjavik, heated largely by natural hot water?",
+  "a": "Iceland"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which Brazilian city is known for a huge Christ the Redeemer statue overlooking it?",
+  "a": "Rio de Janeiro"
  }
 ]
