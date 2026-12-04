@@ -5548,5 +5548,59 @@
   "topic": "Sports",
   "q": "The Ashes is a famous long-running series in which sport?",
   "a": "Cricket"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which planet spins in the opposite direction to most others, so the Sun rises in the west?",
+  "a": "Venus"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which is the only planet in our solar system that is less dense than water?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What is the name of the dwarf planet in the asteroid belt, the largest object there?",
+  "a": "Ceres"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What is the name of the first person to walk on the Moon?",
+  "a": "Neil Armstrong"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What is a huge cloud of gas and dust where new stars are born called?",
+  "a": "Nebula"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which planet has the shortest year, orbiting the Sun fastest?",
+  "a": "Mercury"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which Jupiter moon is the largest moon in the whole solar system?",
+  "a": "Ganymede"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What type of star is our Sun classified as?",
+  "a": "Yellow dwarf"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What is the name of the tiny rocky bodies that are smaller than planets and orbit the Sun?",
+  "a": "Asteroids"
  }
 ]
