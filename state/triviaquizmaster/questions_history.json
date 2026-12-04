@@ -5452,5 +5452,53 @@
   "topic": "Animals",
   "q": "Which animal lives in packs and howls to communicate over long distances?",
   "a": "Wolf"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "What do we call the main circuit board that connects all the parts inside a computer?",
+  "a": "Motherboard"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "What type of battery is commonly used in smartphones and rechargeable laptops?",
+  "a": "Lithium-ion"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "What does Wi-Fi let your devices do?",
+  "a": "Connect wirelessly"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which machine did Charles Babbage design in the 1800s as an early mechanical computer?",
+  "a": "Analytical Engine"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which device turns sound into electrical signals for recording?",
+  "a": "Microphone"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which tiny electronic switch replaced vacuum tubes and was invented at Bell Labs in 1947?",
+  "a": "Transistor"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "Which Dutch company introduced the compact audio cassette tape in 1963?",
+  "a": "Philips"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Technology",
+  "q": "What do we call a program that lets you view websites?",
+  "a": "Browser"
  }
 ]
