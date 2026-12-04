@@ -5602,5 +5602,53 @@
   "topic": "History",
   "q": "Which ancient Greek city-state gave the world an early form of democracy?",
   "a": "Athens"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which planet spins backward compared to most planets, so the Sun rises in the west?",
+  "a": "Venus"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What do we call a group of stars that forms a pattern, like Orion?",
+  "a": "Constellation"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which planet is less dense than water, so it would float in a giant bathtub?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which Jupiter moon is thought to hide a huge ocean under an icy shell?",
+  "a": "Europa"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which dwarf planet is the largest object in the asteroid belt?",
+  "a": "Ceres"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "What do astronauts call a trip outside their spacecraft?",
+  "a": "Spacewalk"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which planet has the shortest year, taking the least time to orbit the Sun?",
+  "a": "Mercury"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Space",
+  "q": "Which NASA spacecraft orbited the dwarf planet Ceres?",
+  "a": "Dawn"
  }
 ]
