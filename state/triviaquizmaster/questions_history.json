@@ -5398,5 +5398,59 @@
   "topic": "Food",
   "q": "What is the name of the Indian cheese that is firm, fresh and does not melt?",
   "a": "Paneer"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which is the tallest land animal?",
+  "a": "Giraffe"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which sea mammal has two long tusks and whiskers on its face?",
+  "a": "Walrus"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which large Australian bird lays dark green eggs and cannot fly?",
+  "a": "Emu"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which small reptile can drop its tail to escape a predator and then regrow it?",
+  "a": "Gecko"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which big cat has a mane on the male?",
+  "a": "Lion"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which insect's caterpillar spins a cocoon that is unraveled to make silk?",
+  "a": "Silkworm moth"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which sea animal has eight arms and can change color to hide?",
+  "a": "Octopus"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which reptile is the closest living relative of birds?",
+  "a": "Crocodile"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Animals",
+  "q": "Which animal lives in packs and howls to communicate over long distances?",
+  "a": "Wolf"
  }
 ]
