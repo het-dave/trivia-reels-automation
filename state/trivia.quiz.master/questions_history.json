@@ -5416,5 +5416,53 @@
   "topic": "Animals",
   "q": "Which is the largest wild cat species, with an orange coat and black stripes?",
   "a": "Tiger"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which country is made up of thousands of islands, including Java and Sumatra?",
+  "a": "Indonesia"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which Italian city is built on canals and lies on a lagoon?",
+  "a": "Venice"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which country is home to Mount Kilimanjaro?",
+  "a": "Tanzania"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which Canadian province has Quebec City as its capital and mostly speaks French?",
+  "a": "Quebec"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which island country lies northwest of Europe and is known for geysers and volcanoes?",
+  "a": "Iceland"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which South American country's name means little Venice?",
+  "a": "Venezuela"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which Indonesian island is called the Island of the Gods?",
+  "a": "Bali"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Geography",
+  "q": "Which sea has no coastline and is named for floating golden seaweed?",
+  "a": "Sargasso Sea"
  }
 ]
