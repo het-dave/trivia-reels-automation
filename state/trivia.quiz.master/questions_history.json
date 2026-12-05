@@ -5662,5 +5662,53 @@
   "topic": "History",
   "q": "Which Italian painter created the ceiling of the Sistine Chapel?",
   "a": "Michelangelo"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "What is the name of the biggest moon in the solar system, which orbits Jupiter?",
+  "a": "Ganymede"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "What do we call the path an object follows as it circles a planet or star?",
+  "a": "Orbit"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "Which Jupiter moon is thought to hide a giant ocean beneath its icy crust?",
+  "a": "Europa"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "What is the name of the dark, cooler patches that appear on the Sun's surface?",
+  "a": "Sunspots"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "Which famous comet was visited by the European probe Giotto in 1986?",
+  "a": "Halley's Comet"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "Which Apollo astronaut was the first person to step onto the Moon?",
+  "a": "Neil Armstrong"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "What is a star-forming cloud of gas and dust in space called?",
+  "a": "Nebula"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Space",
+  "q": "What are the bowl-shaped pits on the Moon made by space rock impacts called?",
+  "a": "Craters"
  }
 ]
