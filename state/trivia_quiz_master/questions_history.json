@@ -5950,5 +5950,53 @@
   "topic": "Movies",
   "q": "In the classic film Casablanca, what does Rick own?",
   "a": "A café"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which Egyptian queen ruled as a pharaoh and built a famous temple at Deir el-Bahari?",
+  "a": "Hatshepsut"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which people of the Andes built the mountaintop city of Machu Picchu?",
+  "a": "Inca"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which English writer of the late 1500s wrote Romeo and Juliet and Hamlet?",
+  "a": "William Shakespeare"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which Sumerian city-state in Mesopotamia is often called one of the world's first cities?",
+  "a": "Uruk"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which ancient people built the pyramids of Giza as tombs for their pharaohs?",
+  "a": "Egyptians"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which Greek city-state gave its name to the world's first known democracy?",
+  "a": "Athens"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which English queen reigned during the 1588 defeat of the Spanish Armada?",
+  "a": "Elizabeth the First"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "History",
+  "q": "Which people of ancient Mesopotamia built giant stepped temple towers called ziggurats?",
+  "a": "Sumerians"
  }
 ]
