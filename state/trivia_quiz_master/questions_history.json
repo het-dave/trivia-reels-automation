@@ -5806,5 +5806,53 @@
   "topic": "Science",
   "q": "Which astronomer proposed that Earth orbits the sun, in a book published in 1543?",
   "a": "Copernicus"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "Which tech company created the Windows operating system?",
+  "a": "Microsoft"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "What language made of only ones and zeros do computers use at their core?",
+  "a": "Binary"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "Which kitchen appliance heats food using invisible microwaves?",
+  "a": "Microwave oven"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "Which Finnish company became famous for very sturdy early mobile phones?",
+  "a": "Nokia"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "Which German engineer built an early gasoline car called the Motorwagen in 1885?",
+  "a": "Karl Benz"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "Which wireless technology, named after a Viking king, connects headphones to phones?",
+  "a": "Bluetooth"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "What is the main material that computer chips are made from?",
+  "a": "Silicon"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Technology",
+  "q": "Which instrument uses lenses to make tiny things look much bigger?",
+  "a": "Microscope"
  }
 ]
