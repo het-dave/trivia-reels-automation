@@ -5890,5 +5890,53 @@
   "topic": "Movies",
   "q": "Which dog duo stars in the Disney film Lady and the Tramp?",
   "a": "Spaniel and mutt"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "What sport is played on a court with a net where players use a paddle and a plastic ball with holes?",
+  "a": "Pickleball"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "Which Olympic event for women combines seven track and field contests?",
+  "a": "Heptathlon"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport do players compete for the America's Cup?",
+  "a": "Sailing"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "Which game is played on a board with sixty-four squares and pieces like rooks and bishops?",
+  "a": "Chess"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In ice hockey, what is the name for scoring three goals in one game by the same player?",
+  "a": "Hat trick"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "Which nation's team is famously known as the All Blacks?",
+  "a": "New Zealand"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport is the Tour de France a famous race?",
+  "a": "Cycling"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport do players score a touchdown?",
+  "a": "American football"
  }
 ]
