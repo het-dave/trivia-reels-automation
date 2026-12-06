@@ -5806,5 +5806,53 @@
   "topic": "Food",
   "q": "Which plant is the source of cocoa beans used to make chocolate?",
   "a": "Cacao tree"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "Which swimming stroke is usually the fastest in competition?",
+  "a": "Freestyle"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport do teams slide a puck into a net while wearing skates?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which Olympic sport do athletes ride bicycles on a banked oval track called a velodrome?",
+  "a": "Track cycling"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which table game do players hit a puck on a cushion of air using paddles?",
+  "a": "Air hockey"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport does a person called a cox steer a long narrow boat?",
+  "a": "Rowing"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In the Olympic sport of diving, which body position is called the pike?",
+  "a": "Bent at the waist"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "Which sport has events called floor exercise, vault, and balance beam for women?",
+  "a": "Gymnastics"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "What does a golfer shout to warn others that a ball is flying toward them?",
+  "a": "Fore"
  }
 ]
