@@ -5938,5 +5938,53 @@
   "topic": "Sports",
   "q": "In which sport do players score a touchdown?",
   "a": "American football"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "Which planet takes only about 88 Earth days to orbit the Sun?",
+  "a": "Mercury"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "Who became the first woman to fly in space?",
+  "a": "Valentina Tereshkova"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "What do we call a pattern of stars like Orion the Hunter?",
+  "a": "Constellation"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "Which constellation contains the star pattern known as the Big Dipper?",
+  "a": "Ursa Major"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "What is the average distance from Earth to the Sun used as a space measuring unit called?",
+  "a": "Astronomical unit"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "What is the name of the first space shuttle to fly into space?",
+  "a": "Columbia"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "Which part of the Apollo spacecraft carried the three astronauts to the Moon and back?",
+  "a": "Command module"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Space",
+  "q": "Which cosmonaut was the first human in space?",
+  "a": "Yuri Gagarin"
  }
 ]
