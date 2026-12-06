@@ -5794,5 +5794,53 @@
   "topic": "Food",
   "q": "Which Swiss dish is made by melting cheese in a pot and dipping bread into it?",
   "a": "Fondue"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "How do bats find insects to eat in the dark?",
+  "a": "Echolocation"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "What is a group of stars forming a pattern in the night sky called?",
+  "a": "Constellation"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "Which scientist won Nobel Prizes in both physics and chemistry and studied radioactivity?",
+  "a": "Marie Curie"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "What is the term for a seed starting to sprout?",
+  "a": "Germination"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "What is the unit of electrical resistance named after a German physicist?",
+  "a": "Ohm"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "Which type of star is our sun classified as?",
+  "a": "Yellow dwarf"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "Which ocean-dwelling animal has three hearts?",
+  "a": "Octopus"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Science",
+  "q": "Which scale, named for a scientist, was long used to measure earthquake strength?",
+  "a": "Richter scale"
  }
 ]
