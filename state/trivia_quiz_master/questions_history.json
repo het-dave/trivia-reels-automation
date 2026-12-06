@@ -6094,5 +6094,53 @@
   "topic": "Sports",
   "q": "What sport is played on a rink and uses a flat disc called a puck?",
   "a": "Ice hockey"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which country has the capital city Lisbon?",
+  "a": "Portugal"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which river flows through Cairo and ends in a large delta?",
+  "a": "Nile"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "The Great Barrier Reef lies off the coast of which Australian state?",
+  "a": "Queensland"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which Himalayan country has the capital city Thimphu?",
+  "a": "Bhutan"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which line of imaginary latitude circles Earth at zero degrees?",
+  "a": "Equator"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which island country is located south of India?",
+  "a": "Sri Lanka"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which European country is home to the Matterhorn?",
+  "a": "Switzerland"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Geography",
+  "q": "Which two countries share the world's longest land border?",
+  "a": "Canada and U.S."
  }
 ]
