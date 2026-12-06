@@ -6046,5 +6046,53 @@
   "topic": "Food",
   "q": "Which country is the origin of the kipferl, the pastry that inspired the croissant?",
   "a": "Austria"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In pole vault, what is the horizontal piece the vaulter must clear called?",
+  "a": "Bar"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport is the Lombardi Trophy awarded?",
+  "a": "Football"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In rowing, what is the person who steers and calls commands to the crew called?",
+  "a": "Coxswain"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "What do you call a score of three goals by one player in a single soccer game?",
+  "a": "Hat trick"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "What is the length of an Olympic swimming pool in meters?",
+  "a": "Fifty"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "In which sport must players avoid touching the pool bottom while trying to score goals?",
+  "a": "Water polo"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "Which Brazilian soccer legend is known by a single name and won three World Cups?",
+  "a": "Pele"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Sports",
+  "q": "What sport is played on a rink and uses a flat disc called a puck?",
+  "a": "Ice hockey"
  }
 ]
