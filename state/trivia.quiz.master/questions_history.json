@@ -5908,5 +5908,53 @@
   "topic": "Animals",
   "q": "Which fish is famous for swimming upstream to lay eggs in the river where it was born?",
   "a": "Salmon"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "Which number system, made only of zeros and ones, do computers use?",
+  "a": "Binary"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "Which American founded the Kodak company and made photography simple for everyone?",
+  "a": "George Eastman"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "What does the first letter O stand for in OLED screens?",
+  "a": "Organic"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "What does the S stand for in the SD memory card?",
+  "a": "Secure"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "What does the R stand for in the computer term RAM?",
+  "a": "Random"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "What do we call the pointing pad built into a laptop below the keyboard?",
+  "a": "Touchpad"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "Which short-range wireless technology is named after a Viking king?",
+  "a": "Bluetooth"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Technology",
+  "q": "What do you call a program you use to visit websites, like Chrome or Safari?",
+  "a": "Browser"
  }
 ]
