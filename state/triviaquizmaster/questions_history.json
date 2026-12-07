@@ -6034,5 +6034,53 @@
   "topic": "Animals",
   "q": "Which animal group does the Komodo dragon belong to?",
   "a": "Lizards"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "Which invention lets people talk over long distances using wires and a handset?",
+  "a": "Telephone"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "Which instrument did Galileo famously point at the sky to spot moons around Jupiter?",
+  "a": "Telescope"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "What is the tiny electronic switch that forms the building block of computer chips?",
+  "a": "Transistor"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "Who wrote notes on the Analytical Engine and is often called the first computer programmer?",
+  "a": "Ada Lovelace"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "Which part of a camera opens briefly to let light reach the film or sensor?",
+  "a": "Shutter"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "What does the first W stand for in www, the start of many web addresses?",
+  "a": "World"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "Which English mathematician proposed a test of whether a machine can seem human?",
+  "a": "Alan Turing"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Technology",
+  "q": "Which Serbian-American inventor is honored in the name of a famous electric car company?",
+  "a": "Nikola Tesla"
  }
 ]
