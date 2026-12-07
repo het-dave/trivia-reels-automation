@@ -6142,5 +6142,53 @@
   "topic": "Geography",
   "q": "Which two countries share the world's longest land border?",
   "a": "Canada and U.S."
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "What is the term for animals that eat only plants?",
+  "a": "Herbivores"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "What is the name for a mammal that lays eggs, like the platypus?",
+  "a": "Monotreme"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "What is the main gas that we breathe out that plants use?",
+  "a": "Carbon dioxide"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "What kind of scientist studies earthquakes?",
+  "a": "Seismologist"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "Which element has the lowest atomic number and is the lightest?",
+  "a": "Hydrogen"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "What do we call the study of weather?",
+  "a": "Meteorology"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "Which type of scientist studies volcanoes?",
+  "a": "Volcanologist"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Science",
+  "q": "What is the main metal in the alloy bronze, along with tin?",
+  "a": "Copper"
  }
 ]
