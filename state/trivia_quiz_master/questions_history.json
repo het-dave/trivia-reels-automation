@@ -6292,5 +6292,53 @@
   "topic": "Animals",
   "q": "Which farm animal gives us wool?",
   "a": "Sheep"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "Which movie series features the characters Marty McFly and a time-traveling DeLorean car?",
+  "a": "Back to the Future"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "Which animated film features a young Hawaiian girl named Lilo?",
+  "a": "Lilo and Stitch"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "Who directed Edward Scissorhands and Beetlejuice?",
+  "a": "Tim Burton"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "In Back to the Future, what speed must the DeLorean reach to time travel?",
+  "a": "88 miles per hour"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "Which animal is Baloo in Disney's The Jungle Book?",
+  "a": "Bear"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "What is the name of the cowboy doll's horse in Toy Story 2 and 3?",
+  "a": "Bullseye"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "Which Alfred Hitchcock film features a famous attack by thousands of birds?",
+  "a": "The Birds"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Movies",
+  "q": "Which movie features a clownfish father searching the ocean for his lost son?",
+  "a": "Finding Nemo"
  }
 ]
