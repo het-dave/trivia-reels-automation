@@ -6004,5 +6004,59 @@
   "topic": "Geography",
   "q": "Which country has the capital New Delhi?",
   "a": "India"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "Which gas makes up most of the air we breathe?",
+  "a": "Nitrogen"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "What is the main gas in the sun's makeup?",
+  "a": "Hydrogen"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "Which scientist first spotted four moons orbiting Jupiter through a telescope?",
+  "a": "Galileo"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "What is the name for a substance's ability to dissolve in a liquid?",
+  "a": "Solubility"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "Which element has the atomic number one?",
+  "a": "Hydrogen"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "What are the tiny structures in cells that make most of their energy?",
+  "a": "Mitochondria"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "What instrument is used to measure air pressure?",
+  "a": "Barometer"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "Which element is the lightest metal, used in rechargeable batteries?",
+  "a": "Lithium"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Science",
+  "q": "What is the only mammal capable of true powered flight?",
+  "a": "Bat"
  }
 ]
