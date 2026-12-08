@@ -6274,5 +6274,53 @@
   "topic": "Geography",
   "q": "Which country lies directly north of Guatemala?",
   "a": "Mexico"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "Which country does the sport of sumo come from?",
+  "a": "Japan"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "In which sport would you find a pitcher's mound and a bullpen?",
+  "a": "Baseball"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "In which Olympic sport do athletes compete in the snatch and the clean and jerk?",
+  "a": "Weightlifting"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "The Kentucky Derby is a famous race for which animal?",
+  "a": "Horses"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "Which sport is played with a puck, a stick, and skates?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "In rowing, what is the name of the person who steers the boat and calls out directions?",
+  "a": "Cox"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "Which Olympic event has athletes run, jump, and throw across ten different competitions for men?",
+  "a": "Decathlon"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sports",
+  "q": "About how many miles long is an Olympic marathon, rounded to the nearest whole number?",
+  "a": "Twenty-six"
  }
 ]
