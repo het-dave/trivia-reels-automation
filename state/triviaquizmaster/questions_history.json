@@ -6322,5 +6322,53 @@
   "topic": "Sports",
   "q": "About how many miles long is an Olympic marathon, rounded to the nearest whole number?",
   "a": "Twenty-six"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "What causes the different phases of the Moon?",
+  "a": "Sunlit side we can see"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "What is the Sun's main role for planets in our solar system?",
+  "a": "It holds them in orbit"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "What kind of star is our Sun, based on its size and color?",
+  "a": "Yellow dwarf"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "What is the name of the dark, flat plains on the Moon that early observers thought were seas?",
+  "a": "Maria"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "Which planet is famous for its bright, wide rings made mostly of ice?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "Which gas giant has a moon named Titan with thick orange haze?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "What do we call it when Earth's shadow falls across the Moon?",
+  "a": "Lunar eclipse"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Space",
+  "q": "What is the point of no return around a black hole called?",
+  "a": "Event horizon"
  }
 ]
