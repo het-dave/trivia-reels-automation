@@ -6178,5 +6178,53 @@
   "topic": "Food",
   "q": "Which fruit is used to make guacamole?",
   "a": "Avocado"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "Which composer wrote The Nutcracker and Swan Lake ballets?",
+  "a": "Tchaikovsky"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "What is the Italian term for a performer playing alone?",
+  "a": "Solo"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "What is the name of the Austrian city where Mozart was born?",
+  "a": "Salzburg"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "Which instrument family do the trumpet, trombone, and tuba belong to?",
+  "a": "Brass"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "Which city is widely known as the birthplace of jazz?",
+  "a": "New Orleans"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "Which Russian composer wrote the opera Eugene Onegin and the Sleeping Beauty ballet?",
+  "a": "Tchaikovsky"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "What is the name for a singing style without any instruments accompanying?",
+  "a": "A cappella"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Music",
+  "q": "Which musical instrument family does the clarinet belong to?",
+  "a": "Woodwind"
  }
 ]
