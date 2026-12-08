@@ -6226,5 +6226,53 @@
   "topic": "Music",
   "q": "Which musical instrument family does the clarinet belong to?",
   "a": "Woodwind"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which European country is shaped like a boot?",
+  "a": "Italy"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which U.S. city is nicknamed the Windy City and sits on Lake Michigan?",
+  "a": "Chicago"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which mountain range contains the peak Aconcagua, the tallest in the Americas?",
+  "a": "Andes"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which sea lies between southern Europe and northern Africa?",
+  "a": "Mediterranean Sea"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which huge lake lies between Kazakhstan and Iran and is called a sea?",
+  "a": "Caspian Sea"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which is the largest Central American country by area?",
+  "a": "Nicaragua"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which country is home to the cities of Osaka and Nagoya?",
+  "a": "Japan"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Geography",
+  "q": "Which country lies directly north of Guatemala?",
+  "a": "Mexico"
  }
 ]
