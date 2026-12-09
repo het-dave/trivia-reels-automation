@@ -6466,5 +6466,53 @@
   "topic": "Movies",
   "q": "Which 1975 film's mechanical shark was nicknamed Bruce by the crew?",
   "a": "Jaws"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which ancient Greek leader, tutored by Aristotle, conquered lands from Greece to India?",
+  "a": "Alexander the Great"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which explorer led the first expedition to reach the South Pole in 1911?",
+  "a": "Roald Amundsen"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which trade network carried silk from China to the West?",
+  "a": "The Silk Road"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which Roman general crossed the Rubicon river in 49 BC, starting a civil war?",
+  "a": "Julius Caesar"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which ancient civilization built the city of Machu Picchu high in the Andes?",
+  "a": "Inca"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which American inventor developed a practical light bulb and a lab at Menlo Park?",
+  "a": "Thomas Edison"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which Viking explorer is said to have founded the first Norse settlement in Greenland?",
+  "a": "Erik the Red"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "History",
+  "q": "Which Roman emperor split rule of the empire among four leaders called the Tetrarchy?",
+  "a": "Diocletian"
  }
 ]
