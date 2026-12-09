@@ -6298,5 +6298,53 @@
   "topic": "Animals",
   "q": "What do tadpoles of most frogs breathe with at first?",
   "a": "Gills"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "What is the name of the small, rechargeable power source inside a smartphone?",
+  "a": "Battery"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "Which rigid airship, named after a German count, carried passengers in the early 1900s?",
+  "a": "Zeppelin"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "Which American painter-turned-inventor developed a famous telegraph code?",
+  "a": "Samuel Morse"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "Which kitchen appliance uses microwaves to heat food quickly?",
+  "a": "Microwave oven"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "What is the name of the software that manages a computer, like Windows or Linux?",
+  "a": "Operating system"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "Which Serbian-American inventor pioneered alternating current electricity systems?",
+  "a": "Nikola Tesla"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "Which invention lets people talk to someone far away by sending voice through wires?",
+  "a": "Telephone"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Technology",
+  "q": "Which admiral popularized the term computer bug after a moth jammed a machine?",
+  "a": "Grace Hopper"
  }
 ]
