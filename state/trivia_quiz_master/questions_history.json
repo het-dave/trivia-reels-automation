@@ -6580,5 +6580,53 @@
   "topic": "Food",
   "q": "Which Italian dessert is made with coffee-soaked ladyfingers and mascarpone cheese?",
   "a": "Tiramisu"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "What shape is the ball used in American football?",
+  "a": "Oval"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "Which Olympic sport has two styles called freestyle and Greco-Roman?",
+  "a": "Wrestling"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "In which place were the ancient Olympic Games held?",
+  "a": "Olympia"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "In cricket, what is it called when a bowler takes three wickets with three balls in a row?",
+  "a": "Hat-trick"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "What is the name of the Olympic race where runners jump over barriers on a track?",
+  "a": "Hurdles"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "Which country wrote the first official soccer rules in 1863?",
+  "a": "England"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "Which of these is one of the five Olympic ring colors?",
+  "a": "Yellow"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "Sports",
+  "q": "In which sport would you hear the score love-all at the start of a match?",
+  "a": "Tennis"
  }
 ]
