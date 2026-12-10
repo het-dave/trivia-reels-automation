@@ -6394,5 +6394,53 @@
   "topic": "Food",
   "q": "Which vegetable is the main ingredient in the Greek dip tzatziki, along with yogurt?",
   "a": "Cucumber"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "How many points is a standard shot inside the three-point line worth in basketball?",
+  "a": "Two"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "Which animal appears on the logo of the Lacoste tennis shirt brand?",
+  "a": "Crocodile"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "In which sport would you compete in an event called keirin?",
+  "a": "Cycling"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "Which track race has runners jump over barriers and a water pit?",
+  "a": "Steeplechase"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "In which sport is a match called a Test played over several days?",
+  "a": "Cricket"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "Which famous car race is held at a speedway in Indianapolis and is named for its length?",
+  "a": "Indy Five Hundred"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "In which sport would you take a slap shot?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Sports",
+  "q": "Which sport is played on a field with a pitcher's mound and a strike zone?",
+  "a": "Baseball"
  }
 ]
