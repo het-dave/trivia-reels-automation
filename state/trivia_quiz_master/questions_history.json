@@ -6628,5 +6628,53 @@
   "topic": "Sports",
   "q": "In which sport would you hear the score love-all at the start of a match?",
   "a": "Tennis"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "What is the name of the process where a liquid turns into a gas at its surface?",
+  "a": "Evaporation"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "Which mineral, made of sodium and chlorine, is found in table salt?",
+  "a": "Halite"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "Which type of animal has feathers, a beak, and lays eggs?",
+  "a": "Bird"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "What is the name of the sweet substance bees make from flower nectar?",
+  "a": "Honey"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "Which type of wave is measured by its pitch, like a high squeak or low rumble?",
+  "a": "Sound"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "What are the three main states of matter?",
+  "a": "Solid, liquid, gas"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "What is the most abundant gas in Earth's air after nitrogen?",
+  "a": "Oxygen"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Science",
+  "q": "What is the name of the scientist famous for the theory of relativity?",
+  "a": "Einstein"
  }
 ]
