@@ -6490,5 +6490,53 @@
   "topic": "Geography",
   "q": "Which mountain range contains the highest peaks on Earth?",
   "a": "Himalayas"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which planet has rings and a moon named Titan with a thick orange atmosphere?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which planet is the farthest from the Sun and has the strongest winds?",
+  "a": "Neptune"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "What is the icy region beyond Neptune that holds many small frozen worlds called?",
+  "a": "Kuiper Belt"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which spacecraft, launched in 1977, was the first to reach interstellar space?",
+  "a": "Voyager One"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "What are the Moon's large dark plains, which early observers thought were seas, called?",
+  "a": "Maria"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which planet is the least dense and would float in a giant bathtub of water?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which planet has the shortest year in the solar system?",
+  "a": "Mercury"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which Apollo mission had to loop around the Moon and return home after an oxygen tank failure?",
+  "a": "Apollo Thirteen"
  }
 ]
