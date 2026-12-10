@@ -6724,5 +6724,53 @@
   "topic": "Movies",
   "q": "Which 1992 Disney film features a genie voiced by Robin Williams?",
   "a": "Aladdin"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which NASA program took astronauts to the Moon's surface from 1969 to 1972?",
+  "a": "Apollo"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "What is the Sun's family of planets and other objects called?",
+  "a": "Solar system"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which blue planet gets its color from methane and is the eighth from the Sun?",
+  "a": "Neptune"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which dwarf planet is found in the asteroid belt?",
+  "a": "Ceres"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "What do we call the force that keeps planets circling the Sun?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "Which country sent the first spacecraft to land softly on the Moon in 1966?",
+  "a": "Soviet Union"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "What is the largest moon of Saturn called?",
+  "a": "Titan"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Space",
+  "q": "What is the name of the first spacecraft that carried people to land on the Moon's surface in 1969?",
+  "a": "Apollo 11"
  }
 ]
