@@ -6622,5 +6622,53 @@
   "topic": "Animals",
   "q": "Which colorful bird is famous for mimicking human speech?",
   "a": "Parrot"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Which programming language is named after a comedy group, though its logo is a snake?",
+  "a": "Python"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Ada Lovelace, who wrote notes on an early machine in the 1840s, is often called the first what?",
+  "a": "Computer programmer"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Which country is credited with inventing paper about two thousand years ago?",
+  "a": "China"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Which tool with a magnetic needle helps travelers find north?",
+  "a": "Compass"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Which German engineer built an early gasoline car with three wheels in 1885?",
+  "a": "Karl Benz"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "What was the name of the Apollo 11 lunar module that landed on the Moon in 1969?",
+  "a": "Eagle"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Which Sony product, launched in 1979, let people listen to cassette music while walking?",
+  "a": "Walkman"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Technology",
+  "q": "Which instrument did Galileo improve to spot four moons circling Jupiter?",
+  "a": "Telescope"
  }
 ]
