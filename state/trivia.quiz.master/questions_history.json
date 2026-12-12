@@ -6586,5 +6586,53 @@
   "topic": "Music",
   "q": "Which Indian string instrument has a long neck and was played by Ravi Shankar?",
   "a": "Sitar"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which vitamin does your skin make when sunlight hits it?",
+  "a": "Vitamin D"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What is the most abundant gas in the atmosphere of Mars?",
+  "a": "Carbon dioxide"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What is the process by which solid ice turns directly into gas called?",
+  "a": "Sublimation"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What is the name for a shooting star that actually reaches the ground?",
+  "a": "Meteorite"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which planet has the shortest day, spinning around in under eleven hours?",
+  "a": "Jupiter"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What is the most abundant metal in Earth's crust?",
+  "a": "Aluminum"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which element's name comes from the Greek word for sun, first found in sunlight?",
+  "a": "Helium"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What kind of wave is sound?",
+  "a": "Pressure wave"
  }
 ]
