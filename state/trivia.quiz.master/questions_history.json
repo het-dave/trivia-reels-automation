@@ -6736,5 +6736,53 @@
   "topic": "Animals",
   "q": "Which animal is cold-blooded, meaning its body heat depends on its surroundings?",
   "a": "Snake"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "Which kitchen gadget cooks food by blowing very hot air around it?",
+  "a": "Air fryer"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "What color is an airplane's flight recorder, even though it is called a black box?",
+  "a": "Bright orange"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "Which Hungarian inventor created the colorful twisting puzzle cube in 1974?",
+  "a": "Erno Rubik"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "Which tiny silicon pieces hold millions of transistors and power modern computers?",
+  "a": "Microchips"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "Which ancient Greek shipwreck find is called the first analog computer?",
+  "a": "Antikythera mechanism"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "What material are the glass strands in fiber optic cables mainly made of?",
+  "a": "Silica"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "Which device, first sold in 1979 by Sony, had headphones and played tapes?",
+  "a": "Walkman"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Technology",
+  "q": "Which device lets you change TV channels from your couch?",
+  "a": "Remote control"
  }
 ]
