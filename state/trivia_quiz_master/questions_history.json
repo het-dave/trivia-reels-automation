@@ -7066,5 +7066,53 @@
   "topic": "Food",
   "q": "Which food is made by drying plums?",
   "a": "Prunes"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "In which sport would you hear the call of a touchdown?",
+  "a": "American football"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "A full marathon is about how many miles long?",
+  "a": "26 miles"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "Rafael Nadal, famous for winning on clay, is from which country?",
+  "a": "Spain"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "What is the name of the area in American football behind each goal line?",
+  "a": "End zone"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "Which Olympic sport has two teams trying to score in a net while treading water?",
+  "a": "Water polo"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "What is the shape of the infield in baseball, with a base at each corner?",
+  "a": "Diamond"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "In American football, how many points is a field goal worth?",
+  "a": "Three"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Sports",
+  "q": "Which country wrote the first common rules of modern soccer in 1863?",
+  "a": "England"
  }
 ]
