@@ -6964,5 +6964,53 @@
   "topic": "Food",
   "q": "Which French pastry is a crescent-shaped, buttery, flaky roll?",
   "a": "Croissant"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "How many legs does an adult spider have?",
+  "a": "Eight"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which planet in our solar system has the largest volcano, Olympus Mons?",
+  "a": "Mars"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What is the main gas that makes up most of Venus's atmosphere?",
+  "a": "Carbon dioxide"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which scientist developed the three laws of motion and a law of universal gravitation?",
+  "a": "Isaac Newton"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "What are tiny living things seen only with a microscope, like bacteria, called?",
+  "a": "Microbes"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which Australian animal has fingerprints so similar to human ones they can be confused?",
+  "a": "Koala"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "How many planets in our solar system are closer to the sun than Earth?",
+  "a": "Two"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Science",
+  "q": "Which group of animals do bats belong to, since they are warm-blooded and nurse their young?",
+  "a": "Mammals"
  }
 ]
