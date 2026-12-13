@@ -7204,5 +7204,53 @@
   "topic": "Animals",
   "q": "Which animal has a pattern of black and white stripes and is a wild relative of the horse?",
   "a": "Zebra"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "In which U.S. state did the Wright brothers grow up and run their bicycle shop?",
+  "a": "Ohio"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "What does lidar, a sensor in some robot vacuums and cars, use to measure distance?",
+  "a": "Laser light"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "Which Polish-born scientist is known for pioneering research on radioactivity?",
+  "a": "Marie Curie"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "Which English woman is often called the first computer programmer for her notes on Babbage's engine?",
+  "a": "Ada Lovelace"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "Which kind of lens do magnifying glasses use?",
+  "a": "Convex"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "Which device sends internet from your modem to many gadgets around the house?",
+  "a": "Router"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "Which Dutch company worked with Sony to create the compact disc?",
+  "a": "Philips"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Technology",
+  "q": "What does the L stand for in the word laser?",
+  "a": "Light"
  }
 ]
