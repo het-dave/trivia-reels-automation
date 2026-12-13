@@ -7108,5 +7108,53 @@
   "topic": "Sports",
   "q": "In which sport would you use a pommel horse, a balance beam, or a vault?",
   "a": "Gymnastics"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which planet is known for its giant system of bright rings?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What is the name of the invisible region around a black hole beyond which nothing can escape?",
+  "a": "Event horizon"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What kind of eclipse happens when Earth passes between the Sun and the Moon?",
+  "a": "Lunar eclipse"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which astronaut was the first American woman to travel into space?",
+  "a": "Sally Ride"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What is the name of the Roman god of the sea after whom the eighth planet is named?",
+  "a": "Neptune"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which planet is known as the Red Planet because of its rusty iron dust?",
+  "a": "Mars"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What is the name of the rocky leftover debris that sometimes lands on Earth from space?",
+  "a": "Meteorite"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which famous telescope, launched in 1990, was named after an American astronomer?",
+  "a": "Hubble"
  }
 ]
