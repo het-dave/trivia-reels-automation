@@ -6880,5 +6880,53 @@
   "topic": "Food",
   "q": "Which fish provides the roe known as ikura in Japanese cuisine?",
   "a": "Salmon"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What do we call a rock from space that reaches Earth's surface?",
+  "a": "Meteorite"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What is the name of the American space agency that sent astronauts to the Moon?",
+  "a": "NASA"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which planet is known for being tipped so its poles get forty-two years of sunlight at a time?",
+  "a": "Uranus"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What is the main reason the Moon always shows us the same face?",
+  "a": "Its spin matches its orbit"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which Russian astronaut, or cosmonaut, was the first human in space?",
+  "a": "Yuri Gagarin"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What color is a star that is very hot, compared with a cooler red star?",
+  "a": "Blue"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "What do we call the sudden bright burst when a massive star explodes?",
+  "a": "Supernova"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Space",
+  "q": "Which astronaut was the second person to step onto the Moon, after Neil Armstrong?",
+  "a": "Buzz Aldrin"
  }
 ]
