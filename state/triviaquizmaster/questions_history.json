@@ -7060,5 +7060,53 @@
   "topic": "Movies",
   "q": "In Disney's Snow White, how many dwarfs does Snow White live with?",
   "a": "Seven"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "In cricket, what is it called when a bowler takes a wicket with three consecutive balls?",
+  "a": "Hat-trick"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "On a golf course, what is a sandy hazard called?",
+  "a": "Bunker"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "In which sport do teams from Europe and the United States compete for the Ryder Cup?",
+  "a": "Golf"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "How many points is a touchdown worth in American football, not counting the extra kick?",
+  "a": "Six"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "In basketball, how many points is a free throw worth?",
+  "a": "One"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "In which sport do you win a yellow jersey, a green jersey, and a polka dot jersey in one race?",
+  "a": "Cycling"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "Which Swiss city is home to the International Olympic Committee headquarters?",
+  "a": "Lausanne"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Sports",
+  "q": "In which sport would you use a pommel horse, a balance beam, or a vault?",
+  "a": "Gymnastics"
  }
 ]
