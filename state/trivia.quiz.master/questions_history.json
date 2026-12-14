@@ -7024,5 +7024,53 @@
   "topic": "Geography",
   "q": "Which narrow country has the capital Hanoi?",
   "a": "Vietnam"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "Which country invented the sport of ice hockey in its modern organized form?",
+  "a": "Canada"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "Which sport is played at Wimbledon on grass, using a yellow-green ball?",
+  "a": "Tennis"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "In what sport do athletes vault over a high bar using a long flexible pole?",
+  "a": "Pole vault"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "Which ancient Greek city gave its name to the original Olympic Games?",
+  "a": "Olympia"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "In Formula One racing, what flag signals the end of a race?",
+  "a": "Checkered flag"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "In which sport do goalies wear masks and block a puck?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "Which Olympic jumping event has a hop, a step, and then a jump into a sand pit?",
+  "a": "Triple jump"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Sports",
+  "q": "Which sport is played at the Super Bowl?",
+  "a": "American football"
  }
 ]
