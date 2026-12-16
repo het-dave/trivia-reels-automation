@@ -7072,5 +7072,59 @@
   "topic": "Sports",
   "q": "Which sport is played at the Super Bowl?",
   "a": "American football"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which is the only kind of bird able to fly backward?",
+  "a": "Hummingbird"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which bird has a loud wailing call and is called a diver in Britain?",
+  "a": "Loon"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which insect has a bright glowing tail on summer nights?",
+  "a": "Firefly"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "What is the name for animals that eat only plants?",
+  "a": "Herbivores"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which animal's group is called a murmuration when thousands twist together in the sky?",
+  "a": "Starlings"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which sea animal has no brain, no heart, and no bones?",
+  "a": "Jellyfish"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which monkey uses its tail like a fifth hand?",
+  "a": "Spider monkey"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "What is a rhino's horn made of?",
+  "a": "Keratin"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Animals",
+  "q": "Which animal group do frogs and salamanders belong to?",
+  "a": "Amphibians"
  }
 ]
