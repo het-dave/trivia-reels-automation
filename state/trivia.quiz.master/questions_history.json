@@ -7126,5 +7126,53 @@
   "topic": "Animals",
   "q": "Which animal group do frogs and salamanders belong to?",
   "a": "Amphibians"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "What name is given to a wheeled robot vehicle that explores the surface of Mars?",
+  "a": "Rover"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "Which German engineer built an early gasoline-powered automobile in 1885?",
+  "a": "Karl Benz"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "Who wrote what is often called the first computer program, for Babbage's machine?",
+  "a": "Ada Lovelace"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "Which video website, started in 2005, uses a red play button as its logo?",
+  "a": "YouTube"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "What kind of invisible light does a typical TV remote control send to the television?",
+  "a": "Infrared"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "Which device copies a paper photo into a digital file?",
+  "a": "Scanner"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "Which instrument lets people see tiny things like cells?",
+  "a": "Microscope"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Technology",
+  "q": "Which Italian astronomer improved the telescope in 1609 and spotted moons around Jupiter?",
+  "a": "Galileo"
  }
 ]
