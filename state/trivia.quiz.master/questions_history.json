@@ -7270,5 +7270,53 @@
   "topic": "Movies",
   "q": "What color is the fish Dory in Finding Nemo?",
   "a": "Blue"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What do we call the brief time during a solar eclipse when the Sun is fully covered?",
+  "a": "Totality"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What do we call a region of space so dense that not even light can escape its pull?",
+  "a": "Black hole"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet has the brightest and widest rings, made mostly of ice chunks?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the Sun mostly made of?",
+  "a": "Hydrogen"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What type of star is our Sun often called, based on its size and color?",
+  "a": "Yellow dwarf"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the name of the giant canyon system on Mars, Valles what?",
+  "a": "Marineris"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the largest object in the asteroid belt, a dwarf planet, called?",
+  "a": "Ceres"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet is seventh from the Sun and was the first found using a telescope?",
+  "a": "Uranus"
  }
 ]
