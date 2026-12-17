@@ -7594,5 +7594,53 @@
   "topic": "Sports",
   "q": "Which Olympic cycling race is ridden over rough dirt trails on special bikes?",
   "a": "Mountain biking"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet in our solar system is the hottest, even though it is not closest to the Sun?",
+  "a": "Venus"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet in our solar system spins the fastest, giving it the shortest day?",
+  "a": "Jupiter"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the hot burst of energy that erupts from the Sun's surface called?",
+  "a": "Solar flare"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which telescope, launched in 1990, orbits Earth and takes sharp pictures of space?",
+  "a": "Hubble"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which giant rocket carried Apollo astronauts toward the Moon?",
+  "a": "Saturn Five"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which Saturn moon shoots icy geysers from its south pole into space?",
+  "a": "Enceladus"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet takes the longest to spin once, making its day longer than its year?",
+  "a": "Venus"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the name of the dwarf planet Pluto's biggest moon?",
+  "a": "Charon"
  }
 ]
