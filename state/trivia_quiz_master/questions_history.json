@@ -7216,5 +7216,53 @@
   "topic": "Movies",
   "q": "Which animal is the roaring mascot shown in the MGM studio logo?",
   "a": "Lion"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Who was the first woman in space, flying in 1963?",
+  "a": "Valentina Tereshkova"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the name of the famous space telescope launched in 1990?",
+  "a": "Hubble"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the tiny, dense leftover core of a collapsed massive star often called?",
+  "a": "Neutron star"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What is the boundary around a black hole, beyond which nothing escapes, called?",
+  "a": "Event horizon"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "How many planets in our solar system are closer to the Sun than Earth is?",
+  "a": "Two"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "What do we call a person who travels into space from the United States or Europe?",
+  "a": "Astronaut"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet is the farthest from the Sun in our solar system's list of eight planets?",
+  "a": "Neptune"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Space",
+  "q": "Which planet is known for its Great Dark Spot seen by Voyager 2?",
+  "a": "Neptune"
  }
 ]
