@@ -2070,5 +2070,19 @@
   "media_id": "17981171322158822",
   "container_id": "18168677605486145",
   "permalink": "https://www.instagram.com/reel/DhDfuFzx7m-/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "kind": "scheduled",
+  "topic": "History",
+  "questions": 8,
+  "engine": "edge-tts",
+  "duration_s": 177.1,
+  "render_s": 147,
+  "published_at": "2026-12-18T05:25:01+00:00",
+  "media_id": "18151995340599432",
+  "container_id": "18168777850486145",
+  "permalink": "https://www.instagram.com/reel/DhE_mZeKoix/"
  }
 ]
