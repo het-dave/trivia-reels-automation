@@ -7696,5 +7696,53 @@
   "topic": "Animals",
   "q": "Which animal is known for its long neck and spotted coat?",
   "a": "Giraffe"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "What is the global network of connected computers that lets you browse websites called?",
+  "a": "The Internet"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "What does the G stand for in GPS, the satellite navigation system?",
+  "a": "Global"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "Which company made the home video game console called the 2600, released in 1977?",
+  "a": "Atari"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "What metal is used for the thin wires inside most household electrical cords?",
+  "a": "Copper"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "Which Finnish student created the Linux kernel in 1991?",
+  "a": "Linus Torvalds"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "What was the name of the 1960s MIT chatbot that imitated a therapist?",
+  "a": "Eliza"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "Which electronic part stores electric charge and is often shaped like a small can?",
+  "a": "Capacitor"
+ },
+ {
+  "date": "2026-12-18",
+  "topic": "Technology",
+  "q": "What is the name of the wireless technology that lets devices join a home internet network?",
+  "a": "Wi-Fi"
  }
 ]
