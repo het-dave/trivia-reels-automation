@@ -7984,5 +7984,59 @@
   "topic": "Sports",
   "q": "What is the name of the cycling stage where riders race alone against the clock?",
   "a": "Time trial"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "Which planet spins in the opposite direction from most others in our solar system?",
+  "a": "Venus"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "How long does it take Earth to orbit the Sun once?",
+  "a": "One year"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "What do we call a space object of ice and dust that grows a long tail?",
+  "a": "Comet"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "Which moon of Saturn is the only moon known to have lakes of liquid on its surface?",
+  "a": "Titan"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "Who was the first American to orbit the Earth, in 1962?",
+  "a": "John Glenn"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "What is the name of the dwarf planet that was once counted as the ninth planet?",
+  "a": "Pluto"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "Which planet has the shortest day, about ten hours long?",
+  "a": "Jupiter"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "What shape is the path of a planet around the Sun, roughly?",
+  "a": "Oval"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Space",
+  "q": "How many planets in our solar system are classed as terrestrial, or rocky?",
+  "a": "Four"
  }
 ]
