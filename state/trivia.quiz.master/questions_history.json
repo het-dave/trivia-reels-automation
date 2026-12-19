@@ -7612,5 +7612,53 @@
   "topic": "Animals",
   "q": "Which yellow and black insect builds a paper nest and can sting?",
   "a": "Wasp"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "What do we call a device that reads barcodes at a store checkout using a beam of light?",
+  "a": "Scanner"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "Which chemical element is the main ingredient of computer chips?",
+  "a": "Silicon"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "What does the G stand for in GPS, the system that finds your location?",
+  "a": "Global"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "Which company made the first handheld mobile phone call in 1973?",
+  "a": "Motorola"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "What does the H stand for in HTML, the language used to build web pages?",
+  "a": "Hypertext"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "What kind of waves does a home Wi-Fi router mainly use to connect your devices?",
+  "a": "Radio waves"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "What do we call a fast train that floats above its track using magnets?",
+  "a": "Maglev"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Technology",
+  "q": "Which company created the Xbox game console?",
+  "a": "Microsoft"
  }
 ]
