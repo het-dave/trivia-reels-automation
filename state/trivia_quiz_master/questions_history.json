@@ -7552,5 +7552,53 @@
   "topic": "Food",
   "q": "Which cheese is the classic topping on a traditional pizza Margherita?",
   "a": "Mozzarella"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "What shape is the baseball infield commonly called?",
+  "a": "Diamond"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "Which tournament crowns the world champion of national soccer teams every four years?",
+  "a": "World Cup"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "In which sport is the Ryder Cup contested?",
+  "a": "Golf"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "In cricket, how many batters from the batting team are on the field at one time?",
+  "a": "Two"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "About how many miles long is a full marathon race?",
+  "a": "Twenty six"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "In soccer, what is the area called where a goalkeeper may use their hands?",
+  "a": "Penalty area"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "Which sport is played with a small hollow plastic ball, a paddle, and a table with a net?",
+  "a": "Table tennis"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "Sports",
+  "q": "Which sport's players compete for the Claret Jug, one of the oldest trophies in sport?",
+  "a": "Golf"
  }
 ]
