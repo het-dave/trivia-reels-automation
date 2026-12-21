@@ -7654,5 +7654,53 @@
   "topic": "Science",
   "q": "Which animal group do spiders, scorpions, and ticks belong to?",
   "a": "Arachnids"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which Canadian city is the nation's capital?",
+  "a": "Ottawa"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which European island country has Valletta as its capital?",
+  "a": "Malta"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which lake on the border of Peru and Bolivia is the highest large navigable lake?",
+  "a": "Lake Titicaca"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "What is the capital of Canada's neighbor to the south, the United States?",
+  "a": "Washington, D.C."
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which country has the city of Marrakech, known for its red walls and busy markets?",
+  "a": "Morocco"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which country is home to the fjord-like Milford Sound and the Southern Alps?",
+  "a": "New Zealand"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which South American country is home to the Galapagos Islands?",
+  "a": "Ecuador"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Geography",
+  "q": "Which African desert covers much of Namibia's coast and is often called one of the oldest deserts?",
+  "a": "Namib Desert"
  }
 ]
