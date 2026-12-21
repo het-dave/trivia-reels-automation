@@ -7600,5 +7600,59 @@
   "topic": "Sports",
   "q": "Which sport's players compete for the Claret Jug, one of the oldest trophies in sport?",
   "a": "Golf"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "Which planet has the most prominent rings visible through a small telescope?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "What is the pigment in skin that gives it color and helps block sunlight?",
+  "a": "Melanin"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "What do you call a tiny living thing that can only be seen with a microscope?",
+  "a": "Microbe"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "What is a group of similar cells working together, like muscle, called?",
+  "a": "Tissue"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "What molecule carries genetic information in living things?",
+  "a": "DNA"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "Which moon of Saturn has a thick orange atmosphere and lakes of liquid methane?",
+  "a": "Titan"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "What force pulls objects toward the ground on Earth?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "What force opposes motion between two touching surfaces?",
+  "a": "Friction"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Science",
+  "q": "Which animal group do spiders, scorpions, and ticks belong to?",
+  "a": "Arachnids"
  }
 ]
