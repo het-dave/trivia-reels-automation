@@ -8140,5 +8140,53 @@
   "topic": "Movies",
   "q": "In the film Citizen Kane, what is the mysterious word Rosebud revealed to be?",
   "a": "A sled"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "Which ancient people wrapped their dead as mummies and buried pharaohs in the Valley of the Kings?",
+  "a": "The Egyptians"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "What name is given to the armored warriors who served lords in old Japan?",
+  "a": "Samurai"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "Which Roman city was buried by the eruption of Mount Vesuvius and later rediscovered?",
+  "a": "Pompeii"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "Which two French brothers launched the first hot air balloon to carry people aloft?",
+  "a": "Montgolfier brothers"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "What is the name of the famous embroidered cloth that shows the Norman conquest of England?",
+  "a": "Bayeux Tapestry"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "Which ancient wonder was a giant statue of the sun god that stood by a Greek island harbor?",
+  "a": "Colossus of Rhodes"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "Which Babylonian king is famous for an early law code carved on a tall stone pillar?",
+  "a": "Hammurabi"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "History",
+  "q": "Which English mathematician wrote what is often called the first computer program?",
+  "a": "Ada Lovelace"
  }
 ]
