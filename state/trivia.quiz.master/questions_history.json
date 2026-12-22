@@ -7714,5 +7714,53 @@
   "topic": "Science",
   "q": "Which gas is commonly used to make party balloons float?",
   "a": "Helium"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "What do we call a named pattern of stars that people picture as a shape in the sky?",
+  "a": "Constellation"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "Which planet did the Cassini spacecraft orbit and study for many years?",
+  "a": "Saturn"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "Which astronaut stayed in lunar orbit while his two crewmates first walked on the Moon?",
+  "a": "Michael Collins"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "What is the brightest star in Earth's night sky?",
+  "a": "Sirius"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "What was the name of the European probe that landed on Saturn's moon Titan?",
+  "a": "Huygens"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "What is the vast, distant cloud thought to surround our solar system with icy bodies?",
+  "a": "Oort Cloud"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "What was the first artificial satellite to orbit Earth?",
+  "a": "Sputnik One"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Space",
+  "q": "Which spacecraft took the first pictures of the far side of the Moon?",
+  "a": "Luna Three"
  }
 ]
