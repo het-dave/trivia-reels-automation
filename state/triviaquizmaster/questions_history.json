@@ -8296,5 +8296,53 @@
   "topic": "Animals",
   "q": "Which fish can puff itself up into a ball to scare off predators?",
   "a": "Pufferfish"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which computer accessory do you slide across a desk to move the pointer?",
+  "a": "Mouse"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which device puts a copy of your computer document onto paper?",
+  "a": "Printer"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which part of a digital camera gathers light and focuses it into an image?",
+  "a": "Lens"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "What do we call a secret word you type to get into an account?",
+  "a": "Password"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "What is the common name for the square barcode you can scan with a phone camera?",
+  "a": "QR code"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which programming language was originally called Oak?",
+  "a": "Java"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which computer scientist led the team that built one of the first compilers?",
+  "a": "Grace Hopper"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "At which research laboratory was the World Wide Web invented?",
+  "a": "CERN"
  }
 ]
