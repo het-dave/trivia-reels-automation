@@ -8056,5 +8056,53 @@
   "topic": "Music",
   "q": "Which singer is widely known as the Queen of Soul?",
   "a": "Aretha Franklin"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "How many players from one soccer team are on the field at the start of a standard match?",
+  "a": "Eleven"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "In which sport do players throw small pointed arrows by hand at a round numbered board?",
+  "a": "Darts"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "In which sport can a player be shown a yellow card and sent to the sin bin?",
+  "a": "Rugby"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "In boxing, what is the name for an upward punch, often aimed at the chin?",
+  "a": "Uppercut"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "Which sport did James Naismith invent using peach baskets as goals?",
+  "a": "Basketball"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "About how long is a marathon, to the nearest kilometer?",
+  "a": "Forty-two kilometers"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "In which water sport do swimmers perform moves together in time to music?",
+  "a": "Artistic swimming"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Sports",
+  "q": "What was the sport of volleyball first called when it was invented?",
+  "a": "Mintonette"
  }
 ]
