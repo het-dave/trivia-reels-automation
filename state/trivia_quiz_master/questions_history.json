@@ -7954,5 +7954,59 @@
   "topic": "Food",
   "q": "Which vegetable is most commonly used to make French fries?",
   "a": "Potato"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which computer device do you move by hand to control the pointer on the screen?",
+  "a": "Mouse"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which device puts a digital document onto paper?",
+  "a": "Printer"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which wearable gadget on your wrist can count steps and show messages?",
+  "a": "Smartwatch"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "What do the black and white squares you scan with a phone camera form?",
+  "a": "QR code"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "What is the common name for unwanted junk email?",
+  "a": "Spam"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which symbol separates the user name from the domain in an email address?",
+  "a": "At sign"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which company introduced the Walkman's famous rival, the iPod?",
+  "a": "Apple"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which Japanese company created the Game Boy handheld console?",
+  "a": "Nintendo"
+ },
+ {
+  "date": "2026-12-23",
+  "topic": "Technology",
+  "q": "Which programming language shares its name with a large snake?",
+  "a": "Python"
  }
 ]
