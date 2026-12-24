@@ -8110,5 +8110,53 @@
   "topic": "Sports",
   "q": "What is the official distance of a marathon, to the nearest mile?",
   "a": "Twenty-six miles"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "Which device turns your voice into an electrical signal?",
+  "a": "Microphone"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "Which is usually the longest key on a computer keyboard?",
+  "a": "Space bar"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "Which simple machine uses a grooved wheel and a rope to help lift loads?",
+  "a": "Pulley"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "How many bits make up one byte?",
+  "a": "Eight"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "Who invented the World Wide Web?",
+  "a": "Tim Berners-Lee"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "Which common keyboard layout is named after letters in its top row?",
+  "a": "Qwerty"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "Which metal is most often used for the electrical wiring inside homes?",
+  "a": "Copper"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Technology",
+  "q": "What melted in an engineer's pocket, inspiring the microwave oven?",
+  "a": "A candy bar"
  }
 ]
