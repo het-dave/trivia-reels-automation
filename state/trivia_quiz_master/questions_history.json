@@ -8248,5 +8248,53 @@
   "topic": "Movies",
   "q": "Who directed the 1927 silent science fiction classic Metropolis?",
   "a": "Fritz Lang"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "What is the name for a medieval soldier in armor who often fought on horseback?",
+  "a": "Knight"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "In which Italian city was the ancient Colosseum built?",
+  "a": "Rome"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "Which ancient Roman town was buried by ash from Mount Vesuvius and later rediscovered?",
+  "a": "Pompeii"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "What did Vikings call the carved alphabet letters they used for writing?",
+  "a": "Runes"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "Which American inventors were brothers who ran a bicycle shop before building airplanes?",
+  "a": "Wright brothers"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "Which ancient city had famous Hanging Gardens, listed among the Seven Wonders?",
+  "a": "Babylon"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "Which ancient people built a huge network of roads and kept records using knotted cords?",
+  "a": "The Inca"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "History",
+  "q": "Which ancient king of Babylon is famous for a law code carved on a tall stone?",
+  "a": "Hammurabi"
  }
 ]
