@@ -8056,5 +8056,59 @@
   "topic": "Food",
   "q": "Which dried fruit is a prune made from?",
   "a": "Plum"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "Which golf club is normally used to roll the ball on the green?",
+  "a": "Putter"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "What color is the very center of a standard Olympic archery target?",
+  "a": "Gold"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "Which martial art has a name often translated as the way of the foot and fist?",
+  "a": "Taekwondo"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "Who is credited with inventing the game of basketball?",
+  "a": "James Naismith"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "What was the original name of the sport now called volleyball?",
+  "a": "Mintonette"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "In snooker, how many points is potting the black ball worth?",
+  "a": "Seven"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "How many players from one team start a standard soccer match on the field?",
+  "a": "Eleven"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "How many strikes does it take for a batter to strike out in baseball?",
+  "a": "Three"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Sports",
+  "q": "What is the official distance of a marathon, to the nearest mile?",
+  "a": "Twenty-six miles"
  }
 ]
