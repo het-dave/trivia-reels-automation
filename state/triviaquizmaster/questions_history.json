@@ -8638,5 +8638,53 @@
   "topic": "Food",
   "q": "Which fruit is botanically a berry, unlike the strawberry?",
   "a": "Banana"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "Which blood cells help the body fight off infections?",
+  "a": "White blood cells"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "Which planet in our solar system spins tipped almost completely on its side?",
+  "a": "Uranus"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "What is the term for a liquid turning into a gas at its surface, below boiling point?",
+  "a": "Evaporation"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "Which scientist described the three famous laws of motion?",
+  "a": "Isaac Newton"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "Which element is a yellow solid long known as brimstone?",
+  "a": "Sulfur"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "What is the name for the gap that nerve signals cross between two nerve cells?",
+  "a": "Synapse"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "Which subatomic particle carries no electric charge and sits in the nucleus?",
+  "a": "Neutron"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Science",
+  "q": "Which instrument is used to measure temperature?",
+  "a": "Thermometer"
  }
 ]
