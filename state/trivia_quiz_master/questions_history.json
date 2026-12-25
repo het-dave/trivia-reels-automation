@@ -8452,5 +8452,53 @@
   "topic": "Food",
   "q": "Which vegetable is the main ingredient in the Indian dish aloo gobi, along with potato?",
   "a": "Cauliflower"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "Which team sport is played in a pool, with players throwing a ball into goals?",
+  "a": "Water polo"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "What is the machine that resurfaces the ice at a skating rink often called?",
+  "a": "Zamboni"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "In modern table tennis, how many points are normally needed to win a game?",
+  "a": "Eleven"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "Which country is the home of capoeira, a martial art that blends in dance and music?",
+  "a": "Brazil"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "In Olympic weightlifting, one lift is the snatch. What is the other?",
+  "a": "Clean and jerk"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "Which Scottish town is widely known as the home of golf?",
+  "a": "St Andrews"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "In which sport do men's national teams compete for the Thomas Cup?",
+  "a": "Badminton"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Sports",
+  "q": "In which American state was the game of pickleball invented?",
+  "a": "Washington"
  }
 ]
