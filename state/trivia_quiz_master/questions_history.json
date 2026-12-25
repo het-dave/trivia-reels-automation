@@ -8296,5 +8296,53 @@
   "topic": "History",
   "q": "Which ancient king of Babylon is famous for a law code carved on a tall stone?",
   "a": "Hammurabi"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "What special outfit keeps astronauts alive during a walk in space?",
+  "a": "Spacesuit"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "What do we call the Moon when its whole face looks lit up from Earth?",
+  "a": "Full moon"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "Which planet is circled by two small moons named Phobos and Deimos?",
+  "a": "Mars"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "The main asteroid belt lies between Mars and which other planet?",
+  "a": "Jupiter"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "What process in the Sun's core produces its energy?",
+  "a": "Nuclear fusion"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "Which moon of Saturn sprays jets of icy water from cracks near its south pole?",
+  "a": "Enceladus"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "What is the name of the largest moon of the planet Uranus?",
+  "a": "Titania"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Space",
+  "q": "Which astronomer first showed that planets travel in oval-shaped orbits?",
+  "a": "Johannes Kepler"
  }
 ]
