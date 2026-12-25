@@ -8398,5 +8398,59 @@
   "topic": "Animals",
   "q": "What shape are the pupils in a goat's eyes?",
   "a": "Rectangular"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "Which vegetable is most often used to make pickles?",
+  "a": "Cucumber"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "Which large fruit usually has a green rind and juicy red flesh?",
+  "a": "Watermelon"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "What do Americans usually call the vegetable that the British call a courgette?",
+  "a": "Zucchini"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "Which of these fruits is a true berry to a botanist?",
+  "a": "Banana"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "The costly spice saffron comes from which kind of flower?",
+  "a": "Crocus"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "Which spice is the lacy covering wrapped around the nutmeg seed?",
+  "a": "Mace"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "The Scoville scale measures which quality in food?",
+  "a": "Spicy heat"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "Which food is made by churning cream?",
+  "a": "Butter"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Food",
+  "q": "Which vegetable is the main ingredient in the Indian dish aloo gobi, along with potato?",
+  "a": "Cauliflower"
  }
 ]
