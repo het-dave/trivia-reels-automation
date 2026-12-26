@@ -8836,5 +8836,59 @@
   "topic": "Space",
   "q": "Which of these is a moon of Mars?",
   "a": "Phobos"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which insect has wings covered in tiny scales and tastes with its feet?",
+  "a": "Butterfly"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which sea animal has an inner shell that is often given to pet birds to peck?",
+  "a": "Cuttlefish"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "What are the bristly plates that some whales use to strain food from water?",
+  "a": "Baleen"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which organ helps a snake analyze scents picked up by its tongue?",
+  "a": "Jacobson's organ"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which insect is famous for rolling balls of animal droppings?",
+  "a": "Dung beetle"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "What is the name for a network of underground rabbit burrows?",
+  "a": "A warren"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which animal is the largest rodent alive?",
+  "a": "Capybara"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which scaly mammal curls into a tight ball when threatened?",
+  "a": "Pangolin"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Animals",
+  "q": "Which small sea creature snaps its claw to stun prey with a shock wave?",
+  "a": "Pistol shrimp"
  }
 ]
