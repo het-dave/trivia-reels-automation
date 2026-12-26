@@ -8554,5 +8554,59 @@
   "topic": "Food",
   "q": "What is the main ingredient in the dip called hummus?",
   "a": "Chickpeas"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "Which object sits at the center of our solar system?",
+  "a": "The Sun"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "Which dwarf planet is famous for a giant heart-shaped region on its surface?",
+  "a": "Pluto"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "What is the name of the larger of the two moons of Mars?",
+  "a": "Phobos"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "What was the name of the small lander that first touched down on a comet?",
+  "a": "Philae"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "What is the point in a planet's orbit where it is farthest from the Sun?",
+  "a": "Aphelion"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "Which tool do astronomers use to make faraway objects in the sky look closer?",
+  "a": "Telescope"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "What process makes the Sun shine?",
+  "a": "Nuclear fusion"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "Which space telescope is famous for its large, gold-coated mirror and giant sunshield?",
+  "a": "James Webb"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Space",
+  "q": "The Big Dipper is part of which constellation?",
+  "a": "The Great Bear"
  }
 ]
