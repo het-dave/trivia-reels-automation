@@ -8500,5 +8500,53 @@
   "topic": "Sports",
   "q": "In which American state was the game of pickleball invented?",
   "a": "Washington"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which machine builds solid objects by adding material one thin layer at a time?",
+  "a": "Three D printer"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which programming language shares its name with a popular nickname for coffee?",
+  "a": "Java"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What does the Q stand for in the name of the QR code?",
+  "a": "Quick"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What did a famous early webcam at Cambridge University keep watch on?",
+  "a": "A coffee pot"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What did the Jacquard loom use to control the patterns it wove?",
+  "a": "Punched cards"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which device gets its name from the words modulator and demodulator?",
+  "a": "Modem"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which Hollywood film star helped invent an early frequency hopping radio system?",
+  "a": "Hedy Lamarr"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Who is credited with inventing the computer mouse in the 1960s?",
+  "a": "Douglas Engelbart"
  }
 ]
