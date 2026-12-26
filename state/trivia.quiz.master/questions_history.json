@@ -8608,5 +8608,53 @@
   "topic": "Space",
   "q": "The Big Dipper is part of which constellation?",
   "a": "The Great Bear"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What do you call the act of restarting a computer?",
+  "a": "Rebooting"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which company introduced the Game Boy handheld console?",
+  "a": "Nintendo"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What was the name of the first electronic programmable computer used by British codebreakers?",
+  "a": "Colossus"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which engineer built the first working integrated circuit at Texas Instruments?",
+  "a": "Jack Kilby"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which device is used to print documents from a computer onto paper?",
+  "a": "Printer"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "Which device lets your computer capture live video of your face during a call?",
+  "a": "Webcam"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What do you call unwanted email sent to huge numbers of people?",
+  "a": "Spam"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Technology",
+  "q": "What is the main circuit board inside a computer called?",
+  "a": "Motherboard"
  }
 ]
