@@ -9190,5 +9190,53 @@
   "topic": "Sports",
   "q": "In which sport can a player score a try?",
   "a": "Rugby"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "What invisible force keeps the planets circling the Sun?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "What do we call the distance that light travels in one year?",
+  "a": "A light-year"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "What word describes the Moon when its sunlit part appears to grow each night?",
+  "a": "Waxing"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "On which planet would you see the Sun rise in the west and set in the east?",
+  "a": "Venus"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "Which American astronaut was the first woman from the United States in space?",
+  "a": "Sally Ride"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "What is the large gap between Saturn's two brightest rings called?",
+  "a": "Cassini Division"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "What protective clothing do astronauts wear during a spacewalk?",
+  "a": "Spacesuit"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Space",
+  "q": "Which planet spins tipped so far over that it seems to roll around the Sun?",
+  "a": "Uranus"
  }
 ]
