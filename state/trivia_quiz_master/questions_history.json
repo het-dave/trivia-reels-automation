@@ -8752,5 +8752,53 @@
   "topic": "Movies",
   "q": "In the animated movie Shrek, what kind of creature is Shrek?",
   "a": "Ogre"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "What name is given to the huge stone tombs built for many ancient Egyptian kings?",
+  "a": "Pyramids"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "Which Roman city was buried under volcanic ash when Mount Vesuvius erupted?",
+  "a": "Pompeii"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "Which Venetian traveler's tales of Asia and Kublai Khan became famous across Europe?",
+  "a": "Marco Polo"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "Which English navigator captained the ship Endeavour on a voyage to the Pacific in 1768?",
+  "a": "James Cook"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "Which ancient Greek thinker is said to have shouted \"Eureka\" after a discovery in his bath?",
+  "a": "Archimedes"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "In which country did the period known as the Meiji Restoration take place?",
+  "a": "Japan"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "Which ancient people of Anatolia, with their capital at Hattusa, were early users of iron?",
+  "a": "Hittites"
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "History",
+  "q": "Which West African empire, ruled by Sunni Ali, grew from the city of Gao?",
+  "a": "Songhai"
  }
 ]
