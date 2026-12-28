@@ -8854,5 +8854,53 @@
   "topic": "Geography",
   "q": "In which country would you find the ancient mountain city of Machu Picchu?",
   "a": "Peru"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "Which tool makes tiny things like cells look much bigger?",
+  "a": "Microscope"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "What do we call atoms of one element with different numbers of neutrons?",
+  "a": "Isotopes"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "Which blood cells are mainly responsible for carrying oxygen?",
+  "a": "Red blood cells"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "Which type of rock forms from layers of sand and mud pressed together over time?",
+  "a": "Sedimentary"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "Which planet spins tipped so far over that it seems to roll around the Sun on its side?",
+  "a": "Uranus"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "Which scientist is famous for three laws describing how planets move around the Sun?",
+  "a": "Johannes Kepler"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "What is the name for the fourth state of matter, found in lightning and stars?",
+  "a": "Plasma"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Science",
+  "q": "Which metal is attracted strongly to an ordinary magnet?",
+  "a": "Nickel"
  }
 ]
