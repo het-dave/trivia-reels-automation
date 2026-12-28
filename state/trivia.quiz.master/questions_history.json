@@ -8950,5 +8950,53 @@
   "topic": "Movies",
   "q": "What kind of car becomes a time machine in Back to the Future?",
   "a": "DeLorean"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "What is the main cause of the ocean tides on Earth?",
+  "a": "The Moon's gravity"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "About how long does light from the Sun take to reach Earth?",
+  "a": "Eight minutes"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "What is the main reason Earth has seasons?",
+  "a": "Its tilted axis"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "Which astronomer is famous for three laws describing how planets move?",
+  "a": "Johannes Kepler"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "Which star cluster is often called the Seven Sisters?",
+  "a": "The Pleiades"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "What is the name of the reddish giant star marking one shoulder of Orion?",
+  "a": "Betelgeuse"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "What is the Moon phase called when its side facing Earth gets no direct sunlight?",
+  "a": "New moon"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Space",
+  "q": "Which Japanese spacecraft first brought samples from an asteroid back to Earth?",
+  "a": "Hayabusa"
  }
 ]
