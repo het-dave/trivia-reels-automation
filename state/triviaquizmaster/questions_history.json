@@ -9490,5 +9490,53 @@
   "topic": "Animals",
   "q": "An elephant's tusks are actually which kind of teeth?",
   "a": "Incisors"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Which wrist gadget can show phone alerts and track your steps?",
+  "a": "Smartwatch"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Which keyboard key erases the letter just before the typing cursor?",
+  "a": "Backspace"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Who introduced printing with movable metal type to Europe?",
+  "a": "Johannes Gutenberg"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Which Edison invention from 1877 could record sound and play it back?",
+  "a": "Phonograph"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Which satellite relayed the first live television pictures across the Atlantic?",
+  "a": "Telstar"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "What was the Java programming language first called?",
+  "a": "Oak"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Which early Xerox computer from the 1970s used windows and a mouse?",
+  "a": "Alto"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Technology",
+  "q": "Which keyboard key, when switched on, makes every letter you type a capital?",
+  "a": "Caps Lock"
  }
 ]
