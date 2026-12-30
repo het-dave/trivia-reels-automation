@@ -9394,5 +9394,53 @@
   "topic": "Space",
   "q": "Which gas makes up most of the thin atmosphere on Mars?",
   "a": "Carbon dioxide"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "Which key on a keyboard is used to erase the character to the left of the cursor?",
+  "a": "Backspace"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "What do we call a portable computer that is made to be used on your lap?",
+  "a": "Laptop"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "Which device sends internet signals around your home without using cables?",
+  "a": "Wireless router"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "What was the name of the early computer network that led to the modern internet?",
+  "a": "Arpanet"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "Which company introduced the floppy disk in the early nineteen seventies?",
+  "a": "IBM"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "What was the first computer mouse's outer case mainly made of?",
+  "a": "Wood"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "What do you call a picture you take of yourself with a phone camera?",
+  "a": "Selfie"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Technology",
+  "q": "Which key on a computer keyboard is often used to start a new line?",
+  "a": "Enter"
  }
 ]
