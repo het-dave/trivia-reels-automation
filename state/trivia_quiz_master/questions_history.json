@@ -9448,5 +9448,53 @@
   "topic": "Geography",
   "q": "Which country is home to the vast salt flat called Salar de Uyuni?",
   "a": "Bolivia"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "Which scientist is famous for explaining evolution by natural selection?",
+  "a": "Charles Darwin"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "What is the name for an animal that hatches in water and often lives on land as an adult?",
+  "a": "Amphibian"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "Which part of the brain mainly helps you keep your balance and coordinate movement?",
+  "a": "Cerebellum"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "Which scientist discovered the electron?",
+  "a": "J. J. Thomson"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "Which organ pumps blood all around your body?",
+  "a": "Heart"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "What do we call animals that regularly eat both plants and other animals?",
+  "a": "Omnivores"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "Which tiny parts of the blood help it to clot when you get a cut?",
+  "a": "Platelets"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Science",
+  "q": "Which doctor used cowpox to create an early vaccine against smallpox?",
+  "a": "Edward Jenner"
  }
 ]
