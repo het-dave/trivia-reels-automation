@@ -9730,5 +9730,53 @@
   "topic": "Geography",
   "q": "What is the highest mountain in South America?",
   "a": "Aconcagua"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "What do we call the preserved, linen-wrapped bodies found in ancient Egyptian tombs?",
+  "a": "Mummies"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "What is the flexible medieval armor made of many linked metal rings called?",
+  "a": "Chain mail"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "During which Chinese dynasty was the Forbidden City in Beijing first built?",
+  "a": "Ming dynasty"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "Who wrote notes on Charles Babbage's Analytical Engine that include an early computer program?",
+  "a": "Ada Lovelace"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "Which early steam locomotive won the famous Rainhill Trials in England in 1829?",
+  "a": "Rocket"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "Which Italian architect designed the great dome of Florence Cathedral?",
+  "a": "Filippo Brunelleschi"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "Which Moroccan traveler journeyed across Africa and Asia in the fourteenth century?",
+  "a": "Ibn Battuta"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "History",
+  "q": "What did the Inca call their system of knotted cords used to record information?",
+  "a": "Quipu"
  }
 ]
