@@ -9298,5 +9298,53 @@
   "topic": "Geography",
   "q": "Which country has the city of Toronto as its largest city?",
   "a": "Canada"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "What colour card does a soccer referee show to send a player off?",
+  "a": "Red"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "In which sport is a perfect routine off a springboard or platform judged?",
+  "a": "Diving"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "Which sport uses the terms spare, split, and gutter ball?",
+  "a": "Ten-pin bowling"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "In the sport of sumo, what is the wrestling ring called?",
+  "a": "Dohyo"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "In netball, which position shares shooting duties with the goal shooter?",
+  "a": "Goal attack"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "Which athlete was the first to run a mile in under four minutes?",
+  "a": "Roger Bannister"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "Which sport do you play if you are competing for the Stanley Cup?",
+  "a": "Ice hockey"
+ },
+ {
+  "date": "2026-12-30",
+  "topic": "Sports",
+  "q": "Which discipline comes first in a standard triathlon?",
+  "a": "Swimming"
  }
 ]
