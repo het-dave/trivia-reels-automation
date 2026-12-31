@@ -9922,5 +9922,59 @@
   "topic": "Movies",
   "q": "In which American city does the boxer Rocky Balboa live and train?",
   "a": "Philadelphia"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "In which sport do athletes ride ocean waves while standing on a board?",
+  "a": "Surfing"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "The Davis Cup is an international team competition in which sport?",
+  "a": "Tennis"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "In which sport do competitors perform a discipline called dressage?",
+  "a": "Equestrian"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "Which country hosted and won the first ever soccer World Cup?",
+  "a": "Uruguay"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "Which Scottish island is famous for the granite used to make curling stones?",
+  "a": "Ailsa Craig"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "Who founded the martial art of judo?",
+  "a": "Jigoro Kano"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "What is the piece of ice hockey equipment that players hit into the net?",
+  "a": "Puck"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "In badminton, the feathers on a top-quality shuttlecock usually come from which bird?",
+  "a": "Goose"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Sports",
+  "q": "Which sport features a position called the libero, who wears a contrasting shirt?",
+  "a": "Volleyball"
  }
 ]
