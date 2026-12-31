@@ -9496,5 +9496,53 @@
   "topic": "Science",
   "q": "Which doctor used cowpox to create an early vaccine against smallpox?",
   "a": "Edward Jenner"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which force keeps the planets moving in orbit around the Sun?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What is the glowing streak seen when a small space rock burns up in our sky?",
+  "a": "Meteor"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which way does a comet's gas tail generally point?",
+  "a": "Away from the Sun"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which galaxy is the nearest large neighbor to our own Milky Way?",
+  "a": "Andromeda"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What causes the colorful glowing lights seen in skies near Earth's poles?",
+  "a": "Solar particles"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which was the first spacecraft to fly past Pluto?",
+  "a": "New Horizons"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What do we call a person trained to travel and work in space?",
+  "a": "Astronaut"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What was the name of the first dog to orbit the Earth?",
+  "a": "Laika"
  }
 ]
