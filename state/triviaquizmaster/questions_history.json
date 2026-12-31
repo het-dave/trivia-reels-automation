@@ -9826,5 +9826,53 @@
   "topic": "Food",
   "q": "Which fried balls are made from ground chickpeas or fava beans?",
   "a": "Falafel"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "Which force keeps our feet on the ground and pulls a dropped ball downward?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "What is the chemical name for the main substance in limestone and chalk?",
+  "a": "Calcium carbonate"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "Which scientist is known for the uncertainty principle in quantum physics?",
+  "a": "Werner Heisenberg"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "Which element has the chemical symbol spelled by the single letter W?",
+  "a": "Tungsten"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "What is the name for the boundary around a black hole where not even light can escape?",
+  "a": "Event horizon"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "Which tiny animals, nicknamed water bears, can survive being almost completely dried out?",
+  "a": "Tardigrades"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "What force slows a sliding book until it stops on a table?",
+  "a": "Friction"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Science",
+  "q": "Which planet is the closest to the Sun?",
+  "a": "Mercury"
  }
 ]
