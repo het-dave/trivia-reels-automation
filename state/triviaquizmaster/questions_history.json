@@ -9976,5 +9976,59 @@
   "topic": "Sports",
   "q": "Which sport features a position called the libero, who wears a contrasting shirt?",
   "a": "Volleyball"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which star sits almost directly above Earth's North Pole?",
+  "a": "Polaris"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What is the nearest large galaxy to our own Milky Way?",
+  "a": "Andromeda"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What was the name of the first rover to drive on Mars?",
+  "a": "Sojourner"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Who discovered the planet Uranus?",
+  "a": "William Herschel"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What is the name of the largest moon in our solar system?",
+  "a": "Ganymede"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "What colorful sky glow appears near the poles when solar particles hit our air?",
+  "a": "Aurora"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which asteroid did NASA's Dawn spacecraft orbit before traveling on to Ceres?",
+  "a": "Vesta"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which planet has a day only about forty minutes longer than a day on Earth?",
+  "a": "Mars"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Space",
+  "q": "Which spacecraft was the first to go into orbit around the planet Mercury?",
+  "a": "Messenger"
  }
 ]
