@@ -9874,5 +9874,53 @@
   "topic": "Science",
   "q": "Which planet is the closest to the Sun?",
   "a": "Mercury"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "In Home Alone, to which city is Kevin's family flying when they leave him behind?",
+  "a": "Paris"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "What is the name for an artist who creates everyday sound effects for films?",
+  "a": "Foley artist"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "In Hitchcock's Rear Window, why is the hero stuck in his apartment?",
+  "a": "A broken leg"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "What is the name of the helpful robot in the 1956 film Forbidden Planet?",
+  "a": "Robby"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "Which filmmaker made the silhouette animation The Adventures of Prince Achmed?",
+  "a": "Lotte Reiniger"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "Which animation studio made the stop-motion film Kubo and the Two Strings?",
+  "a": "Laika"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "Who is the fur-loving villain in One Hundred and One Dalmatians?",
+  "a": "Cruella de Vil"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Movies",
+  "q": "In which American city does the boxer Rocky Balboa live and train?",
+  "a": "Philadelphia"
  }
 ]
