@@ -9790,5 +9790,59 @@
   "topic": "Space",
   "q": "What are the colorful lights seen in the skies near Earth's North Pole called?",
   "a": "Northern lights"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What are the tiny dots that make up a digital picture called?",
+  "a": "Pixels"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which kind of panel turns sunlight directly into electricity?",
+  "a": "Solar panel"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What do we call the small data file a website saves in your web browser?",
+  "a": "Cookie"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which German craftsman developed a famous printing press with movable metal type?",
+  "a": "Johannes Gutenberg"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What does the P stand for in a PDF file?",
+  "a": "Portable"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which company created the PlayStation video game console?",
+  "a": "Sony"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What does the U stand for in USB, the common computer connector?",
+  "a": "Universal"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What is the name of the penguin mascot of the Linux operating system?",
+  "a": "Tux"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which metal is used for the glowing filament in classic light bulbs?",
+  "a": "Tungsten"
  }
 ]
