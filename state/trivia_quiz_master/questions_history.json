@@ -9850,5 +9850,53 @@
   "topic": "Geography",
   "q": "Which peninsula do Spain and Portugal share?",
   "a": "Iberian"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "Which force keeps our feet on the ground?",
+  "a": "Gravity"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "Which part of a plant usually makes most of its food using sunlight?",
+  "a": "Leaves"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "Which scientist discovered penicillin after noticing mold on a laboratory dish?",
+  "a": "Alexander Fleming"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "Which element did Henry Cavendish identify as a distinct gas he called inflammable air?",
+  "a": "Hydrogen"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "Which object in space has the biggest effect on Earth's ocean tides?",
+  "a": "The Moon"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "What do we call an animal that is mostly active during the daytime?",
+  "a": "Diurnal"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "What is the name of the green pigment that captures light in plants?",
+  "a": "Chlorophyll"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Science",
+  "q": "Which scientist proposed the three laws of motion?",
+  "a": "Isaac Newton"
  }
 ]
