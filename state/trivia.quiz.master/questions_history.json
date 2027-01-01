@@ -9742,5 +9742,53 @@
   "topic": "Food",
   "q": "Which food is made from ground peanuts and often spread on bread?",
   "a": "Peanut butter"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "Which is the nearest large galaxy to our own?",
+  "a": "Andromeda"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "Which star is the closest to our Sun?",
+  "a": "Proxima Centauri"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "What is it called when a planet passes directly across the face of the Sun?",
+  "a": "Transit"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "Which astronomer first reported seeing the four large moons of Jupiter?",
+  "a": "Galileo Galilei"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "Which part of a comet generally points away from the Sun?",
+  "a": "Tail"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "Which dwarf planet has a small moon named Dysnomia?",
+  "a": "Eris"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "What is a space rock's glowing streak through our night sky commonly called?",
+  "a": "Shooting star"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Space",
+  "q": "What are the colorful lights seen in the skies near Earth's North Pole called?",
+  "a": "Northern lights"
  }
 ]
