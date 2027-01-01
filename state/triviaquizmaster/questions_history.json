@@ -10030,5 +10030,59 @@
   "topic": "Space",
   "q": "Which spacecraft was the first to go into orbit around the planet Mercury?",
   "a": "Messenger"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "Which is the largest living kind of bird?",
+  "a": "Ostrich"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "What color is the skin under a polar bear's fur?",
+  "a": "Black"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "What do some whales use to filter tiny food from seawater?",
+  "a": "Baleen"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "Which part of an insect's body are its legs attached to?",
+  "a": "Thorax"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "What color is the blood of a horseshoe crab?",
+  "a": "Blue"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "Which bird has its nostrils near the very tip of its long bill?",
+  "a": "Kiwi"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "What word describes animals that are mainly active at dawn and dusk?",
+  "a": "Crepuscular"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "Which slow tree-dwelling animal often hangs upside down from branches?",
+  "a": "Sloth"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Animals",
+  "q": "Which animal's name comes from Greek words meaning river horse?",
+  "a": "Hippopotamus"
  }
 ]
