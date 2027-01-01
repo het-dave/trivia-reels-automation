@@ -10084,5 +10084,53 @@
   "topic": "Animals",
   "q": "Which animal's name comes from Greek words meaning river horse?",
   "a": "Hippopotamus"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What do you call the blinking mark that shows where your typing will appear?",
+  "a": "Cursor"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What do we call the tiny dots that together make up a digital picture?",
+  "a": "Pixels"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which flat device turns sunlight directly into electricity?",
+  "a": "Solar panel"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What do we call software that is designed to harm or sneak into a computer?",
+  "a": "Malware"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "What technology uses laser light to record images that appear three dimensional?",
+  "a": "Holography"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which engineer is credited with choosing the at sign for email addresses?",
+  "a": "Ray Tomlinson"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "At which Xerox research center was the pioneering Alto computer developed?",
+  "a": "Palo Alto"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Technology",
+  "q": "Which German craftsman introduced printing with movable metal type to Europe?",
+  "a": "Johannes Gutenberg"
  }
 ]
