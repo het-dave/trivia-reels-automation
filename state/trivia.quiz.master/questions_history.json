@@ -9688,5 +9688,59 @@
   "topic": "History",
   "q": "Which Greek god was shown by the giant statue known as the Colossus of Rhodes?",
   "a": "Helios"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which fruit is dried to make the snack called a raisin?",
+  "a": "Grape"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which food is the main ingredient in a classic omelette?",
+  "a": "Eggs"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which ground seed paste is a key flavor in hummus alongside chickpeas?",
+  "a": "Tahini"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which herb is the main leafy ingredient in classic Genoese pesto?",
+  "a": "Basil"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which grain is the main ingredient in traditional Scottish porridge?",
+  "a": "Oats"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which Japanese seasoning paste is made by fermenting soybeans with a mold called koji?",
+  "a": "Miso"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which milk is traditionally used to make Spanish Manchego cheese?",
+  "a": "Sheep milk"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "What is a dried plum most commonly called?",
+  "a": "Prune"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Food",
+  "q": "Which food is made from ground peanuts and often spread on bread?",
+  "a": "Peanut butter"
  }
 ]
