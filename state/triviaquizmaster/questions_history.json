@@ -10384,5 +10384,59 @@
   "topic": "Sports",
   "q": "Which gymnastics apparatus has two curved handles on top?",
   "a": "Pommel horse"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which planet is widely nicknamed the Red Planet?",
+  "a": "Mars"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which star is commonly known as the North Star?",
+  "a": "Polaris"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which planet has the hottest average surface temperature in our solar system?",
+  "a": "Venus"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which moon of Uranus has a jumbled, patchwork surface with giant cliffs and grooves?",
+  "a": "Miranda"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which constellation is commonly known as the Southern Cross?",
+  "a": "Crux"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "What do astronauts wear to stay safe while working outside their spacecraft?",
+  "a": "Spacesuit"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which animal was the first to orbit Earth, aboard a Soviet spacecraft in 1957?",
+  "a": "A dog"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which moon of Jupiter is the largest moon in the solar system?",
+  "a": "Ganymede"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Space",
+  "q": "Which mission was the first to fly a spacecraft past Pluto?",
+  "a": "New Horizons"
  }
 ]
