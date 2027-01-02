@@ -10042,5 +10042,53 @@
   "topic": "Movies",
   "q": "Which was the first movie to win the Academy Award for Best Animated Feature?",
   "a": "Shrek"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "What is the name of the ancient Egyptian writing system that uses picture symbols?",
+  "a": "Hieroglyphs"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "What large wooden animal did the Greeks use to sneak into Troy in the famous legend?",
+  "a": "A horse"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "Which brothers made the first powered airplane flight at Kitty Hawk?",
+  "a": "Wright brothers"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "What stone slab helped scholars finally read ancient Egyptian writing?",
+  "a": "Rosetta Stone"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "Which ancient wonder was said to be a lush terraced garden in Mesopotamia?",
+  "a": "Hanging Gardens"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "Which Anglo-Saxon king of Wessex is known as the Great?",
+  "a": "Alfred"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "Which ancient king of Macedon was the father of Alexander the Great?",
+  "a": "Philip the Second"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "History",
+  "q": "Which ancient civilization on the island of Crete built the palace of Knossos?",
+  "a": "Minoans"
  }
 ]
