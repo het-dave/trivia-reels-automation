@@ -9946,5 +9946,53 @@
   "topic": "Food",
   "q": "Which root vegetable was bred to supply much of the world's table sugar?",
   "a": "Sugar beet"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "In golf, what is the term for a score of one stroke under par on a hole?",
+  "a": "Birdie"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "In rugby union, how many points is a try worth?",
+  "a": "Five"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "Which country is the traditional home of the martial art taekwondo?",
+  "a": "Korea"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "In tennis, what is the word for a score tied at forty all?",
+  "a": "Deuce"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "In ten-pin bowling, what is three strikes in a row called?",
+  "a": "Turkey"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "Which sport awards the Davis Cup to national men's teams?",
+  "a": "Tennis"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "How many players from one team are on the ice in hockey at full strength, counting the goalie?",
+  "a": "Six"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Sports",
+  "q": "In which sport can a player score a strike, a spare, or a turkey?",
+  "a": "Bowling"
  }
 ]
