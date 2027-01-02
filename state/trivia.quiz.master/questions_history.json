@@ -9994,5 +9994,53 @@
   "topic": "Animals",
   "q": "Which animal is the tallest living on land?",
   "a": "Giraffe"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which instrument usually has six strings and is often strummed with a pick?",
+  "a": "Guitar"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which Jamaican singer led the band called the Wailers?",
+  "a": "Bob Marley"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which composer wrote the set of piano pieces called Pictures at an Exhibition?",
+  "a": "Modest Mussorgsky"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which brass instrument uses a long sliding tube to change notes?",
+  "a": "Trombone"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which Australian wind instrument is traditionally made from a hollow trunk or branch?",
+  "a": "Didgeridoo"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "What does the musical term crescendo tell a player to do?",
+  "a": "Gradually get louder"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Who wrote the famous Wedding March for A Midsummer Night's Dream?",
+  "a": "Felix Mendelssohn"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "What is the name for the closing section added at the end of a piece of music?",
+  "a": "Coda"
  }
 ]
