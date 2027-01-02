@@ -10234,5 +10234,53 @@
   "topic": "Food",
   "q": "Which pasta has a name that means little butterflies in Italian?",
   "a": "Farfalle"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which Jamaican music style is most closely linked with Bob Marley?",
+  "a": "Reggae"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which brass instrument usually changes notes with a long sliding tube?",
+  "a": "Trombone"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "What is the name for the distance from one note to the next note with the same letter name?",
+  "a": "An octave"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which musical symbol cancels an earlier sharp or flat?",
+  "a": "Natural"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which French composer wrote the gentle piano pieces called Gymnopedies?",
+  "a": "Erik Satie"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which small Andean string instrument was sometimes made using an armadillo shell?",
+  "a": "Charango"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which wind instrument is traditionally associated with Aboriginal peoples of northern Australia?",
+  "a": "Didgeridoo"
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Music",
+  "q": "Which orchestral drums can be tuned to different notes, often using a foot pedal?",
+  "a": "Timpani"
  }
 ]
